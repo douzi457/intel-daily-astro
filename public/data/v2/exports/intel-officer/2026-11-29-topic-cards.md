@@ -1,27 +1,27 @@
-## 选题1：OpenAI's new countersuit accuses Apple o
-- 角度：OpenAI 指控 Apple 施压第三方开发者，凸显了 iOS 生态封闭性与 AI 助手深度集成之
+## 选题1：OpenAI 的新反诉指控苹果“非法向供应商施压”
+- 角度：这是AI大厂首次通过法律手段干预硬件供应链的排他性合作。如果 OpenAI 胜诉，将打破硬件巨头对上
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，4家媒体
-- 验证：查阅原文[OpenAI's new countersuit accus...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[OpenAI 的新反诉指控苹果“非法向供应商施压”...]
 - 风险：发布时间未知，需核实
-- 形式：观点评论
+- 形式：实测教程
 
 ---
 
-## 选题2：OpenAI says heavy ChatGPT users may hit 
-- 角度：合并 Chat 和 Work 将导致重度用户的 API 配额限制提前触发，直接考验 OpenAI 的
+## 选题2：OpenAI 反诉苹果窃取商业秘密并涉嫌胁迫共享供应商
+- 角度：若 OpenAI 指控成立，将重新定义 AI 巨头间合作的法律边界，尤其是对‘技术隔离墙’的要求。这
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，3家媒体
-- 验证：查阅原文[OpenAI says heavy ChatGPT user...]
+- 证据：核心信号第2条，2家媒体
+- 验证：查阅原文[OpenAI 反诉苹果窃取商业秘密并涉嫌胁迫共享供应商...]
 - 风险：发布时间未知，需核实
-- 形式：观点评论
+- 形式：实测教程
 
 ---
 
-## 选题3：Anthropic denies that Claude is 'trained
-- 角度：Anthropic 否认“破坏工作”的指控，实际上是在回应 AI 对齐（Alignment）领域的核
+## 选题3：使 AI 代理能够通过 Amazon Bedrock AgentCore 付款来
+- 角度：这是 Agent 走向‘自主经济体’的关键一步。通过标准化支付接口，Agent 可以像人一样在数字市
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第3条，2家媒体
-- 验证：查阅原文[Anthropic denies that Claude i...]
+- 证据：核心信号第3条，1家媒体
+- 验证：查阅原文[使 AI 代理能够通过 Amazon Bedrock Age...]
 - 风险：发布时间未知，需核实
-- 形式：观点评论
+- 形式：实测教程
