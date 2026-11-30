@@ -1,27 +1,27 @@
-## 选题1：OpenAI's new countersuit accuses Apple o
-- 角度：此案标志着AI巨头从合作走向对抗的转折点。如果OpenAI胜诉，将确立AI应用作为‘准基础设施’的法
+## 选题1：Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全
+- 角度：主权AI不再是纯政治口号，Sakana的介入证明了AI算力与模型正成为继芯片、互联网后的第三大科技主
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，3家媒体
-- 验证：查阅原文[OpenAI's new countersuit accus...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：Anthropic denies that Claude is 'trained
-- 角度：对于Agent开发者而言，模型的‘可靠性’比‘能力’更重要。如果用户认为AI是‘不可靠的合作伙伴’，
+## 选题2：革命与文艺复兴 - Thariq Shihipar，OpenAI
+- 角度：如果大模型真能实现“假设生成”，将彻底颠覆科研流程。对创作者来说，这是一个极佳的话题切入点：展示AI
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，3家媒体
-- 验证：查阅原文[Anthropic denies that Claude i...]
+- 证据：核心信号第2条，1家媒体
+- 验证：查阅原文[革命与文艺复兴 - Thariq Shihipar，Open...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：Amazon says hackers' AI agents found and
-- 角度：这是AI Agent从‘辅助工具’转变为‘自主行动者’的安全里程碑。对于开源项目而言，这意味着代码仓
+## 选题3：[AINews] GPT-6.2 Astra, the #2 Frontier 
+- 角度：大模型的“性价比”首次成为比“能力上限”更核心的竞争维度。对于开发者，低成本API意味着可以无限次调
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[Amazon says hackers' AI agents...]
+- 证据：核心信号第3条，4家媒体
+- 验证：查阅原文[[AINews] GPT-6.2 Astra, the #2...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
