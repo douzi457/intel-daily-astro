@@ -1,27 +1,27 @@
-## 选题1：Apple's rocky iPhone Duo rollout continu
-- 角度：iPhone Duo是苹果进军折叠形态的关键一战，首批发货遇屏幕短缺暴露了高端柔性屏供应链的脆弱性。
+## 选题1：OpenAI 与 SpaceX 达成新协议后扭转了 Cursor 中断的局面
+- 角度：算力已成为AI产品体验的分水岭。OpenAI动用非传统算力供应商（SpaceX）来保Cursor这种
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，3家媒体
-- 验证：查阅原文[Apple's rocky iPhone Duo rollo...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[OpenAI 与 SpaceX 达成新协议后扭转了 Curs...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：Amazon takes another shot at productivit
-- 角度：亚马逊的重试折射出大厂对Agent落地企业场景的信心与焦虑并存。对开源Agent开发者而言，这是观察
+## 选题2：OpenAI 称苹果正试图粉碎其硬件野心
+- 角度：这是AI巨头对平台巨头的正面宣战。若OpenAI成功绕开iOS生态，将重塑AI硬件的发行标准。对于做
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，2家媒体
-- 验证：查阅原文[Amazon takes another shot at p...]
+- 证据：核心信号第2条，1家媒体
+- 验证：查阅原文[OpenAI 称苹果正试图粉碎其硬件野心...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：OpenAI says Apple is trying to crush its
-- 角度：OpenAI与苹果的冲突揭示了AI时代硬件入口的争夺战已进入白热化。对Agent技术创作者而言，这意
+## 选题3：Anthropic 推迟人工智能模型训练以解决安全和“自我改进”问题
+- 角度：这是首个顶级实验室因‘自我改进’风险主动踩刹车的事件。它标志着AI安全从PR话术变为工程约束。对Ag
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[OpenAI says Apple is trying to...]
+- 验证：查阅原文[Anthropic 推迟人工智能模型训练以解决安全和“自我改...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
