@@ -1,27 +1,27 @@
-## 选题1：Google makes it easier to find your favo
-- 角度：此功能标志着搜索范式从“找公开信息”向“找我的信息”转变。对于关注Agent技术的创作者，这是理解‘
+## 选题1：Apple's rocky iPhone Duo rollout continu
+- 角度：iPhone Duo是苹果进军折叠形态的关键一战，首批发货遇屏幕短缺暴露了高端柔性屏供应链的脆弱性。
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，5家媒体
-- 验证：查阅原文[Google makes it easier to find...]
+- 证据：核心信号第1条，3家媒体
+- 验证：查阅原文[Apple's rocky iPhone Duo rollo...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：OpenAI rolls out Dots agent to ChatGPT P
-- 角度：Dots的推送是Agent技术从Demo走向SaaS变现的关键节点。对于技术创作者，理解其如何通过移
+## 选题2：Amazon takes another shot at productivit
+- 角度：亚马逊的重试折射出大厂对Agent落地企业场景的信心与焦虑并存。对开源Agent开发者而言，这是观察
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第2条，2家媒体
-- 验证：查阅原文[OpenAI rolls out Dots agent to...]
+- 验证：查阅原文[Amazon takes another shot at p...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：You can now use Claude by talking to you
-- 角度：这是‘去屏幕化’AI交互的标志性事件。对于技术创作者，理解如何在受限硬件（手表）上运行LLM交互，是
+## 选题3：OpenAI says Apple is trying to crush its
+- 角度：OpenAI与苹果的冲突揭示了AI时代硬件入口的争夺战已进入白热化。对Agent技术创作者而言，这意
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[You can now use Claude by talk...]
+- 验证：查阅原文[OpenAI says Apple is trying to...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
