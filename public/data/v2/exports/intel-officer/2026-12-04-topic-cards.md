@@ -1,27 +1,27 @@
-## 选题1：OpenAI slapped with a human rights compl
-- 角度：这是首个将AI算力能耗直接上升至'人权'诉讼的案件，若法院受理并推进，可能开创'碳排放=人权侵害'的
+## 选题1：OpenAI 因其气候污染而遭到人权投诉
+- 角度：这是AI行业首次面临国际人权框架下的气候问责，标志着AI治理从技术伦理转向地缘政治与ESG合规。对创
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第1条，1家媒体
-- 验证：查阅原文[OpenAI slapped with a human ri...]
+- 验证：查阅原文[OpenAI 因其气候污染而遭到人权投诉...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：Amazon bans AI toys that taught kids abo
-- 角度：AI玩具是面向最低龄用户且具物理交互的AI产品，其内容安全失败案例是'AI+IoT'赛道的警示灯，开
+## 选题2：使 AI 代理能够通过 Amazon Bedrock AgentCore 付款来
+- 角度：AI代理获得支付能力是Agent经济（Agent Economy）的关键里程碑。对于技术创作者，这意
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，5家媒体
-- 验证：查阅原文[Amazon bans AI toys that taugh...]
+- 证据：核心信号第2条，1家媒体
+- 验证：查阅原文[使 AI 代理能够通过 Amazon Bedrock Age...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：Apple's iPhone App of the Year is a play
-- 角度：苹果年度App奖具有强大的开发者风向标效应，此次选中'反AI'应用向iOS生态传递了'功能堆叠≠价值
+## 选题3：革命与文艺复兴 - Thariq Shihipar，OpenAI
+- 角度：大厂核心研究员的视角往往预示产品走向。将AI比作'文艺复兴'而非'工业革命'，暗示了从标准化生产向个
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[Apple's iPhone App of the Year...]
+- 验证：查阅原文[革命与文艺复兴 - Thariq Shihipar，Open...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
