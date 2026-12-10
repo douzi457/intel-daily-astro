@@ -1,27 +1,27 @@
-## 选题1：As Google launches its AI agent 'minis,'
-- 角度：谷歌和Meta同日推动Agent从独立聊天窗口进入即时通讯场景，标志着Agent产品化从'工具'走向
+## 选题1：ChatGPT 再次成为 Apple 在美国下载次数最多的免费 iPhone 应
+- 角度：ChatGPT连续霸榜意味着移动端AI交互已形成路径依赖。对开发者而言，这是验证“AI优先”工作流可
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，5家媒体
-- 验证：查阅原文[As Google launches its AI agen...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[ChatGPT 再次成为 Apple 在美国下载次数最多的免...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：Claude's new explore page will let you f
-- 角度：Claude Explore页面把AI Artifacts从'个人生成'推向'团队共享'，意味着AI
+## 选题2：OpenAI 表示 ChatGPT 针对涉及他人“暴力风险”的对话采取了新的干预
+- 角度：这一举措标志着AI从“被动过滤”转向“主动干预”，直接重塑了人机交互的信任基础。对内容创作者而言，需
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，2家媒体
-- 验证：查阅原文[Claude's new explore page will...]
+- 证据：核心信号第2条，1家媒体
+- 验证：查阅原文[OpenAI 表示 ChatGPT 针对涉及他人“暴力风险”...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：Sequoia-backed Astrocade bets AI-generat
-- 角度：AI生成游戏是2025-2026年最热的AI应用赛道之一，Sequoia背书增加了行业关注度。但'生
+## 选题3：sponsors/unslothai - Sponsor Star
+- 角度：Unsloth代表了“高效微调+极致量化”的技术派系，其社区驱动的商业化模式为独立开发者提供了可复制
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第3条，2家媒体
-- 验证：查阅原文[Sequoia-backed Astrocade bets ...]
+- 证据：核心信号第3条，4家媒体
+- 验证：查阅原文[sponsors/unslothai - Sponsor S...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
