@@ -1,5 +1,5 @@
 ## 选题1：DeepSeek-v4.1-Flash-1214
-- 角度：DeepSeek v4.1-Flash的发布标志着低成本、低延迟模型在Agent场景中的竞争白热化，
+- 角度：DeepSeek持续高频更新Flash系列，旨在以更低成本实现高效推理，这对构建大规模Agent应用
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第1条，5家媒体
 - 验证：查阅原文[DeepSeek-v4.1-Flash-1214...]
@@ -8,20 +8,20 @@
 
 ---
 
-## 选题2：Alishahryar1/free-claude-code
-- 角度：“免费AI工具”类仓库在开发者社区常引发版权与合规争议，此类项目虽能快速获取流量，但若创作者直接推荐
+## 选题2：OpenAI 声称 ChatGPT 将比 Skydive 更快地使用您的计算机
+- 角度：OpenAI对Agent速度的激进宣传反映了大厂在计算机操作能力上的军备竞赛，但速度并非Agent落
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，1家媒体
-- 验证：查阅原文[Alishahryar1/free-claude-code...]
+- 证据：核心信号第2条，2家媒体
+- 验证：查阅原文[OpenAI 声称 ChatGPT 将比 Skydive 更...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：openai/openai-cookbook
-- 角度：OpenAI官方Cookbook是构建稳定Agent系统的基础设施，其新增内容直接反映了OpenAI
+## 选题3：Alishahryar1/free-claude-code
+- 角度：免费替代高端AI编码工具的项目层出不穷，该开源项目可能吸引大量寻求低成本方案的开发者，但其技术可行性
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[openai/openai-cookbook...]
+- 验证：查阅原文[Alishahryar1/free-claude-code...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
