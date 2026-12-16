@@ -173,6 +173,60 @@ def fetch_bilibili(item, keyword):
     return uniq[:3]
 
 
+# ── Monid 免费接口（第二期，2026-12-16 实测 $0）──
+# Reddit/YouTube 搜索走 provider sft 免费档：50 次/小时、200 次/天。
+# Key 由老大填仓库 Secrets（MONID_API_KEY），workflow env 传进来；
+# 没 Key 就整路跳过。每次调用约 5–20 秒，超时给 60 秒。
+
+def _monid_run(endpoint, body, api_key):
+    payload = json.dumps({
+        'provider': 'sft', 'endpoint': endpoint,
+        'input': {'body': body},
+    }).encode('utf-8')
+    req = urllib.request.Request(
+        'https://api.monid.ai/v1/run', data=payload,
+        headers={'Content-Type': 'application/json',
+                 'Authorization': f'Bearer {api_key}', **UA})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        resp = json.loads(r.read().decode('utf-8', 'replace'))
+    return resp.get('output') or {}
+
+
+def fetch_monid(item, keyword):
+    out = []
+    api_key = os.environ.get('MONID_API_KEY', '')
+    if not api_key or not keyword or not keyword.isascii():
+        return out
+    try:
+        data = _monid_run('/free/reddit/search',
+                          {'query': keyword, 'limit': 3,
+                           'postedWithin': 'this-week'}, api_key)
+        for p in (data.get('posts') or [])[:3]:
+            out.append({
+                'platform': 'Reddit',
+                'title': (p.get('title') or '')[:120],
+                'url': p.get('url', ''),
+                'heat': f"r/{p.get('subreddit', '')} · 赞 {p.get('likes') or 0} · 评论 {p.get('comments') or 0}",
+                'text': (p.get('text') or '')[:300],
+            })
+    except Exception as e:
+        print(f"  deep_read monid reddit 跳过: {str(e)[:80]}", flush=True)
+    try:
+        data = _monid_run('/free/youtube/search',
+                          {'query': keyword, 'limit': 3}, api_key)
+        for v in (data.get('videos') or [])[:3]:
+            out.append({
+                'platform': 'YouTube',
+                'title': (v.get('title') or '')[:120],
+                'url': v.get('url', ''),
+                'heat': f"播放 {v.get('views') or 0} · 评论 {v.get('comments') or 0}",
+                'text': (v.get('text') or '')[:300],
+            })
+    except Exception as e:
+        print(f"  deep_read monid youtube 跳过: {str(e)[:80]}", flush=True)
+    return out
+
+
 # ── LLM 归纳：只根据 sources 写三行，没料留空 ──
 
 PROMPT = """你是情报编辑。下面是一条新闻和网上找到的一手讨论材料。
@@ -296,6 +350,7 @@ def run(date_str):
             sources += fetch_github(item, keyword)
             sources += fetch_v2ex(item, keyword)
             sources += fetch_bilibili(item, keyword)
+            sources += fetch_monid(item, keyword)
             # 同一链接去重，最多留 6 条来历
             seen, uniq = set(), []
             for s in sources:
