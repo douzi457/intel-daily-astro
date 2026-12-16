@@ -44,6 +44,7 @@ jobs:
           AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
           AGNES_BASE_URL: ${{ secrets.AGNES_BASE_URL || 'https://api.agnes-ai.cn/v1' }}
           AGNES_MODEL: ${{ secrets.AGNES_MODEL || 'agnes-3.0-flash' }}
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
         run: |
           python scripts/summarize_top10.py --date $(TZ='Asia/Shanghai' date +%Y-%m-%d) || echo "summarizer failed, continuing"
 
