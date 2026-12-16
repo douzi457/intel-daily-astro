@@ -1,27 +1,27 @@
-## 选题1：OpenAI: Dynamic Weird Machine Programmin
-- 角度：该事件标志着Agent技术栈从静态部署向动态解释的转变。对于做Agent内容的创作者，这是理解LLM
+## 选题1：Opensky - OpenAI Skydive 的开源替代品
+- 角度：对于不想将数据上传至云端、追求极致隐私或希望自定义交互逻辑的开发者，Opensky提供了一个低门槛的
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，2家媒体
-- 验证：查阅原文[OpenAI: Dynamic Weird Machine ...]
+- 证据：核心信号第1条，4家媒体
+- 验证：查阅原文[Opensky - OpenAI Skydive 的开源替代...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：Opensky - OpenAI Skydive 的最佳开源替代品
-- 角度：开源社区对大厂新功能的快速复刻能力正在改变AI工具生态。对于创作者，这类项目是挖掘“信息差”和“技术
+## 选题2：Muse 登陆美国 Meta AI 眼镜
+- 角度：AI眼镜的竞争核心正从“硬件堆料”转向“端侧算法效率”。Muse的落地证明了轻量化多模态模型在消费级
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，3家媒体
-- 验证：查阅原文[Opensky - OpenAI Skydive 的最佳开源...]
+- 证据：核心信号第2条，1家媒体
+- 验证：查阅原文[Muse 登陆美国 Meta AI 眼镜...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：jamwithai/production-agentic-rag-course
-- 角度：Agentic RAG是当前Agent工程化的核心赛道，多数内容仍停留在概念层。该课程提供了可直接落
+## 选题3：OpenAI 认为人工智能代理需要变得更简单
+- 角度：如果OpenAI坚持极简路线，将直接削弱第三方Agent框架（如LangChain、AutoGPT）
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[jamwithai/production-agentic-r...]
+- 验证：查阅原文[OpenAI 认为人工智能代理需要变得更简单...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
