@@ -61,6 +61,40 @@ def _match(text, keyword):
     return keyword.lower() in text.lower()
 
 
+_STOP = {'the', 'and', 'for', 'with', 'from', 'that', 'this', 'will',
+         'has', 'have', 'are', 'was', 'were', 'its', 'new', 'says',
+         'said', 'over', 'after', 'into', 'about', 'more', 'than'}
+
+
+def _extra_terms(item, keyword):
+    """条目标题里除关键词外的区分词（英文词），用来判来历是不是讲同一件事。
+    2026-12-16 首跑教训：只用 topic（如 OpenAI）搜，捞回同公司别的话题，
+    归纳串到别的新闻上。原文标题多为英文，正好拿来对英文来历。"""
+    text = ' '.join(str(item.get(k) or '') for k in ('title', 'ai_title'))
+    kw = keyword.lower()
+    terms = []
+    for w in re.findall(r'[A-Za-z][A-Za-z0-9.\-]{2,}', text):
+        lw = w.lower().strip('.-')
+        if lw in _STOP or lw == kw or kw in lw or lw in kw:
+            continue
+        if lw not in terms:
+            terms.append(lw)
+    return terms[:8]
+
+
+def _relevant(item, keyword, source):
+    """来历须与条目共享至少一个区分词；条目本身的 GitHub 仓直接放行。
+    条目没有区分词（纯中文标题）时无法判断，放行靠归纳 prompt 把关。"""
+    if source.get('platform') in ('GitHub', 'GitHub Issue') and \
+            'github.com' in (item.get('url') or ''):
+        return True
+    terms = _extra_terms(item, keyword)
+    if not terms:
+        return True
+    hay = (source.get('title', '') + ' ' + source.get('text', '')).lower()
+    return any(t in hay for t in terms)
+
+
 # ── 各路采集：返回 [{platform, title, url, heat, text}]，失败返回 [] ──
 
 def fetch_github(item, keyword):
@@ -197,9 +231,12 @@ def fetch_monid(item, keyword):
     api_key = os.environ.get('MONID_API_KEY', '')
     if not api_key or not keyword or not keyword.isascii():
         return out
+    # 查询带上最长的区分词收窄范围，如 "OpenAI lawsuit"，少捞同公司热闹
+    terms = _extra_terms(item, keyword)
+    query = keyword + (' ' + max(terms, key=len) if terms else '')
     try:
         data = _monid_run('/free/reddit/search',
-                          {'query': keyword, 'limit': 3,
+                          {'query': query, 'limit': 3,
                            'postedWithin': 'this-week'}, api_key)
         for p in (data.get('posts') or [])[:3]:
             out.append({
@@ -213,7 +250,7 @@ def fetch_monid(item, keyword):
         print(f"  deep_read monid reddit 跳过: {str(e)[:80]}", flush=True)
     try:
         data = _monid_run('/free/youtube/search',
-                          {'query': keyword, 'limit': 3}, api_key)
+                          {'query': query, 'limit': 3}, api_key)
         for v in (data.get('videos') or [])[:3]:
             out.append({
                 'platform': 'YouTube',
@@ -230,6 +267,8 @@ def fetch_monid(item, keyword):
 # ── LLM 归纳：只根据 sources 写三行，没料留空 ──
 
 PROMPT = """你是情报编辑。下面是一条新闻和网上找到的一手讨论材料。
+只归纳与这条新闻事件直接相关的材料；同公司、同产品但讲的是别的事，忽略不写。
+材料全都无关时，三行全部留空字符串。
 只根据材料写三行归纳，材料里没有的就留空字符串，绝不编造、绝不补充常识。
 每行不超过 60 字，说人话，不用「不是……是……」翻案腔，不用「一句话总结：」这类提示语。
 - praise：材料里真实出现的好评或认可点
@@ -339,7 +378,8 @@ def run(date_str):
         last_call = 0.0
         for item in featured:
             url = item.get('url') or ''
-            key = hashlib.sha1(url.encode('utf-8')).hexdigest()
+            # v2：2026-12-16 相关性过滤上线，旧缓存（串话题版）不再复用
+            key = hashlib.sha1(('v2' + url).encode('utf-8')).hexdigest()
             cached = cache.get(key)
             if cached and now - cached.get('ts', 0) < CACHE_TTL:
                 item['deep_read'] = cached['deep_read']
@@ -351,6 +391,8 @@ def run(date_str):
             sources += fetch_v2ex(item, keyword)
             sources += fetch_bilibili(item, keyword)
             sources += fetch_monid(item, keyword)
+            # 相关性过滤：只留讲同一件事的来历（见 _relevant）
+            sources = [s for s in sources if _relevant(item, keyword, s)]
             # 同一链接去重，最多留 6 条来历
             seen, uniq = set(), []
             for s in sources:
