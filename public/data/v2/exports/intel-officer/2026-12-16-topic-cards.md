@@ -1,27 +1,27 @@
-## 选题1：The New York Times reaches AI licensing 
-- 角度：这不仅是商业新闻，更是AI数据合规的里程碑。对于依赖外部内容的Agent开发者，这意味着底层模型的“
+## 选题1：OpenAI 的安全审计师之一 Goodfire 以 2.1B 美元的估值筹集了
+- 角度：安全审计从内部职能转向独立资本运作，反映AI治理基础设施化趋势。21亿美元估值表明市场愿意为风险隔离
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，5家媒体
-- 验证：查阅原文[The New York Times reaches AI ...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[OpenAI 的安全审计师之一 Goodfire 以 2.1...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：The Anthropic and OpenAI SDKs blew up my
-- 角度：随着Agent从云向端侧下沉，75MB的开销在移动端或IoT设备上可能是致命的。这是开发者在工程落地
+## 选题2：Anthropic 和 OpenAI SDK 将我的 Go 二进制文件大小增加了
+- 角度：SDK体积膨胀是边缘侧Agent部署的隐形杀手。开发者若忽视二进制优化，可能导致嵌入式设备无法运行复
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第2条，1家媒体
-- 验证：查阅原文[The Anthropic and OpenAI SDKs ...]
+- 验证：查阅原文[Anthropic 和 OpenAI SDK 将我的 Go ...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：Claude now lets you create widgets on iO
-- 角度：这是AI原生应用的形态进化。Widget打破了“对话框”的UI枷锁，证明LLM可以适配OS的碎片化U
+## 选题3：openai/plugins
+- 角度：插件化是Agent从单体走向分布式协作的基础设施。OpenAI公开接口规范将加速工具生态繁荣，但可能
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[Claude now lets you create wid...]
+- 验证：查阅原文[openai/plugins...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
