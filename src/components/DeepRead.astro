@@ -12,11 +12,13 @@ const lines = deepRead ? [
   ['实测', deepRead.hands_on],
 ].filter(([, v]) => v && String(v).trim()) : [];
 const sources = deepRead?.sources || [];
-const show = lines.length > 0 || sources.length > 0;
+// 来源标注口径（老大 2026-12-16）：有必要才标。归纳结论靠来历站住，
+// 有归纳才显示来历；只有来历没归纳，整块不显示，不凑版面。
+const show = lines.length > 0;
 ---
 {show && (
   <div class="deep-read">
-    <p class="deep-read-head">一手讨论{deepRead.evidence_level ? ` · ${deepRead.evidence_level}` : ''}</p>
+    <p class="deep-read-head">一手讨论</p>
     {lines.map(([label, text]) => (
       <p class="deep-read-line"><b>{label}：</b>{text}</p>
     ))}
