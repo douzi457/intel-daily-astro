@@ -2061,6 +2061,30 @@ def _sync_executive_summary_to_latest(result, output_dir, date):
         print(f"  -> Failed to sync executive_summary to latest.json: {e}", file=sys.stderr)
 
 
+def _resolve_input_path(date_str, input_path):
+    """跨零点保护：workflow 每一步现算日期，采集在零点前、processor 在零点后时，
+    --input 会指向尚不存在的次日文件。此时回退到最近一天已有的 daily 文件，
+    并把 date 一并改回那一天，避免把旧数据标成新日期。"""
+    path = Path(input_path)
+    if path.exists():
+        return date_str, path
+    try:
+        target = datetime.strptime(date_str, '%Y-%m-%d').date()
+    except ValueError:
+        return date_str, path
+    for delta in range(1, 4):
+        prev = target - timedelta(days=delta)
+        candidate = path.parent / f'daily-{prev.isoformat()}.json'
+        if candidate.exists():
+            print(
+                f"INPUT_DATE_FALLBACK: {path} 不存在，改用 {candidate} "
+                f"(date {date_str} -> {prev.isoformat()})",
+                file=sys.stderr,
+            )
+            return prev.isoformat(), candidate
+    return date_str, path
+
+
 def main():
     import argparse
     parser = argparse.ArgumentParser()
@@ -2068,6 +2092,8 @@ def main():
     parser.add_argument('--input', required=True)
     parser.add_argument('--output', default=None)
     args = parser.parse_args()
+    args.date, input_path = _resolve_input_path(args.date, args.input)
+    args.input = str(input_path)
     
     with open('config/profiles/ai-open-source-agent-creator.json', encoding='utf-8') as f:
         profile_config = json.load(f)

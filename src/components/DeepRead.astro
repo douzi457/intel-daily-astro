@@ -1,0 +1,40 @@
+---
+// DeepRead：一手讨论深读块（2026-12-15 第一期）
+// 数据来自 scripts/deep_read.py 写进条目的 deep_read 字段：
+// 口碑 / 争议 / 实测三行归纳 + 来历链接。没料就不渲染，不占版面。
+interface Props {
+  deepRead?: any;
+}
+const { deepRead } = Astro.props;
+const lines = deepRead ? [
+  ['口碑', deepRead.praise],
+  ['争议', deepRead.dispute],
+  ['实测', deepRead.hands_on],
+].filter(([, v]) => v && String(v).trim()) : [];
+const sources = deepRead?.sources || [];
+const show = lines.length > 0 || sources.length > 0;
+---
+{show && (
+  <div class="deep-read">
+    <p class="deep-read-head">一手讨论{deepRead.evidence_level ? ` · ${deepRead.evidence_level}` : ''}</p>
+    {lines.map(([label, text]) => (
+      <p class="deep-read-line"><b>{label}：</b>{text}</p>
+    ))}
+    {sources.length > 0 && (
+      <p class="deep-read-src">
+        来历：{sources.map((s: any, i: number) => (
+          <>{i > 0 && ' · '}<a href={s.url} target="_blank" rel="noopener">{s.platform}{s.heat ? `（${s.heat}）` : ''}</a></>
+        ))}
+      </p>
+    )}
+  </div>
+)}
+<style>
+  .deep-read { margin-top: 10px; padding: 10px 12px; border: 1px dashed var(--border); border-radius: var(--radius-md); background: var(--bg-card); }
+  .deep-read-head { font-size: 12px; font-weight: 700; color: var(--accent); margin: 0 0 6px; }
+  .deep-read-line { font-size: 13px; color: var(--text-p); line-height: 1.6; margin: 0 0 4px; }
+  .deep-read-line b { color: var(--ink-4); font-weight: 700; }
+  .deep-read-src { font-size: 12px; color: var(--text-m); line-height: 1.6; margin: 6px 0 0; }
+  .deep-read-src a { color: var(--accent); text-decoration: none; }
+  .deep-read-src a:hover { text-decoration: underline; }
+</style>

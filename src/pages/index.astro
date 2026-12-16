@@ -6,6 +6,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Footer from '../components/Footer.astro';
 import LayoutShell from '../components/LayoutShell.astro';
 import SiteNav from '../components/SiteNav.astro';
+import DeepRead from '../components/DeepRead.astro';
 import { getDayData, getAllDates } from '../utils/data.ts';
 import { SITE } from '../lib/constants';
 import type { IntelItem, V4DailyData } from '../lib/types';
@@ -298,6 +299,7 @@ const featuredUrls = new Set(topFeatured.map(it => it.url));
                 <h2><a href={hAnchor}>{hero.ai_title || hero.title}</a></h2>
                 <p class="featured-summary">{hero.ai_summary}</p>
                 {hero.ai_reason && (<p class="featured-reason"><b>为什么值得关注：</b>{hero.ai_reason}</p>)}
+                <DeepRead deepRead={(hero as any).deep_read} />
                 <div class="featured-meta">
                   <span>{hero.source}</span>
                   {fmtHM(hero.published_at) && <span class="featured-time">{fmtHM(hero.published_at)}</span>}
@@ -324,6 +326,7 @@ const featuredUrls = new Set(topFeatured.map(it => it.url));
                     <h3><a href={anchor}>{item.ai_title || item.title}</a></h3>
                     <p class="featured-summary">{item.ai_summary}</p>
                     {item.ai_reason && (<p class="featured-reason"><b>为什么值得关注：</b>{item.ai_reason}</p>)}
+                    <DeepRead deepRead={(item as any).deep_read} />
                     <div class="featured-meta">
                       <span>{item.source}</span>
                       {fmtHM(item.published_at) && <span class="featured-time">{fmtHM(item.published_at)}</span>}

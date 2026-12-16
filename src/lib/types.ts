@@ -18,6 +18,8 @@ export interface IntelItem {
   cross_sources?: number;
   // v5：事件归一字段（650deb38 管线批次加的 topic，见 docs/scoring.md 附近说明）
   topic?: string;
+  // deep_read：一手讨论深读（scripts/deep_read.py 写，口碑/争议/实测+来历）
+  deep_read?: any;
 }
 
 /** 合并来源 */

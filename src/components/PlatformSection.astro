@@ -1,6 +1,7 @@
 ---
 // 平台分区列表组件
 import type { IntelItem, PlatformMeta } from '../lib/types';
+import DeepRead from './DeepRead.astro';
 import { getPlatformMeta, SECTION_ORDER, SECTION_CATEGORIES_ZH, SECTION_CATEGORIES_EN } from '../lib/constants';
 
 interface Props {
@@ -90,6 +91,7 @@ const showLessLabel = locale === 'zh' ? '收起更多' : 'Show less';
                     {(item.cross_sources || 0) >= 3 && <span class="cross-badge">🌐 {locale === 'zh' ? '多源确认' : 'Confirmed'}</span>}
                   </div>
                   {item.desc && <div class="news-desc">{item.desc}</div>}
+                  <DeepRead deepRead={(item as any).deep_read} />
                   {sibs.length > 0 && (
                     <div class="topic-siblings">
                       <span>同主题还有 {sibs.length} 条</span>
@@ -158,6 +160,7 @@ const showLessLabel = locale === 'zh' ? '收起更多' : 'Show less';
                     {(item.cross_sources || 0) >= 3 && <span class="cross-badge">🌐 {locale === 'zh' ? '多源确认' : 'Confirmed'}</span>}
                       </div>
                       {item.desc && <div class="news-desc">{item.desc}</div>}
+                  <DeepRead deepRead={(item as any).deep_read} />
                       {sibs.length > 0 && (
                         <div class="topic-siblings">
                           <span>同主题还有 {sibs.length} 条</span>

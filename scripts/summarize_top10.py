@@ -302,6 +302,13 @@ def main():
             print(f"  今日一句话: {insight[:60]}", flush=True)
         json.dump(v4, open(v4_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print(f"已同步 {synced} 条摘要到 {v4_path}")
+        # 精选深读（2026-12-15 第一期）：公开 API 找一手讨论写 deep_read。
+        # 全隔离，挂了只是少三行字，不拖垮摘要同步与构建。
+        try:
+            import deep_read
+            deep_read.run(args.date)
+        except Exception as e:
+            print(f"  deep_read 异常，已跳过: {str(e)[:80]}", flush=True)
     else:
         print(f"v4 文件不存在，跳过同步: {v4_path}")
 

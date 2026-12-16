@@ -41,6 +41,7 @@ export function getDayData(dateStr: string, locale: Locale = 'zh'): DayData {
         merged_sources: item.merged_sources || undefined,
         cross_sources: item.cross_sources || 0,
         topic: item.topic || undefined,
+        deep_read: item.deep_read || undefined,
       })),
     };
   }
