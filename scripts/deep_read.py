@@ -328,7 +328,7 @@ def evidence_level(item):
     return '单源'
 
 
-def pick_featured(v4, limit=5):
+def pick_featured(v4, limit=10):
     pool = []
     for items in (v4.get('by_category') or {}).values():
         if isinstance(items, list):
