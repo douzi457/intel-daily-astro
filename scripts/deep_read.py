@@ -269,6 +269,8 @@ def fetch_monid(item, keyword):
 PROMPT = """你是情报编辑。下面是一条新闻和网上找到的一手讨论材料。
 只归纳与这条新闻事件直接相关的材料；同公司、同产品但讲的是别的事，忽略不写。
 材料全都无关时，三行全部留空字符串。
+只对上公司名、会议名、产品名不算相关：新闻标题里的具体人物、地点或事件，
+材料里至少对上一处，才可以写进归纳；对不上的材料一律当无关。
 只根据材料写三行归纳，材料里没有的就留空字符串，绝不编造、绝不补充常识。
 每行不超过 60 字，说人话，不用「不是……是……」翻案腔，不用「一句话总结：」这类提示语。
 - praise：材料里真实出现的好评或认可点
@@ -378,8 +380,8 @@ def run(date_str):
         last_call = 0.0
         for item in featured:
             url = item.get('url') or ''
-            # v2：2026-12-16 相关性过滤上线，旧缓存（串话题版）不再复用
-            key = hashlib.sha1(('v2' + url).encode('utf-8')).hexdigest()
+            # v3：2026-12-18 归纳相关性口径收紧（只对上公司/会议名不算），旧缓存作废
+            key = hashlib.sha1(('v3' + url).encode('utf-8')).hexdigest()
             cached = cache.get(key)
             if cached and now - cached.get('ts', 0) < CACHE_TTL:
                 item['deep_read'] = cached['deep_read']
