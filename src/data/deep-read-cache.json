@@ -1657,22 +1657,22 @@
   }
  },
  "3ea6c22e28f340c0e3e7709a9ddd4f47cddd8d57": {
-  "ts": 1797726198.9729798,
+  "ts": 1797887260.6789453,
   "deep_read": {
    "sources": [
     {
      "platform": "YouTube",
      "title": "Researchers Got Their Own Agent's Decisions Right Just 51% of the Time",
      "url": "https://www.youtube.com/watch?v=KCWy8Dyv__c",
-     "heat": "播放 1 · 评论 0"
+     "heat": "播放 12 · 评论 0"
     }
    ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
+   "praise": "研究对OpenAI内部Codex代理的决策监控效果进行了量化，揭示了人类监督的实际局限性。",
+   "dispute": "研究人员仅51%的时间能正确判断代理的研究决策，显示人类难以有效监督复杂代理行为。",
+   "hands_on": "基于15万条内部上下文数据，人类在代理研究决策上的正确率仅为51%。",
    "evidence_level": "单源",
    "keyword": "OpenAI",
-   "fetched_at": "2026-12-20 08:23"
+   "fetched_at": "2026-12-22 05:08"
   }
  },
  "8484511f23ddfe1279b63c8b189f4f6d1921d8e5": {
@@ -1903,52 +1903,46 @@
   }
  },
  "9f4fd3ec7b117556c35181a2eef633e6168e9910": {
-  "ts": 1797726198.9729798,
+  "ts": 1797887260.6789453,
   "deep_read": {
    "sources": [
     {
      "platform": "GitHub",
-     "title": "microsoft/TokenEconomizer ★9502",
+     "title": "microsoft/TokenEconomizer ★9573",
      "url": "https://github.com/microsoft/TokenEconomizer",
-     "heat": "star 9502"
+     "heat": "star 9573"
     },
     {
      "platform": "Reddit",
      "title": "Token budgeting should be OpenAI's job, not mine",
      "url": "https://www.reddit.com/r/ChatGPT/comments/1yoq4jm/token_budgeting_should_be_openais_job_not_mine/",
-     "heat": "r/ChatGPT · 赞 18 · 评论 29"
-    },
-    {
-     "platform": "Reddit",
-     "title": "I started wondering whether my own tools were holding back the AI agents using them. So I rebuilt everything.",
-     "url": "https://www.reddit.com/r/aigamedev/comments/1ylikbz/i_started_wondering_whether_my_own_tools_were/",
-     "heat": "r/aigamedev · 赞 70 · 评论 52"
+     "heat": "r/ChatGPT · 赞 19 · 评论 30"
     },
     {
      "platform": "YouTube",
-     "title": "Microsoft TokenEconomizer (2026): Cut AI Coding Costs by Up to 31%!",
-     "url": "https://www.youtube.com/watch?v=5a9jwJj4-QA",
+     "title": "[Explained] TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
+     "url": "https://www.youtube.com/watch?v=K6q4ogZdvug",
      "heat": "播放 11 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Microsoft Token Economizer: Cut AI Coding Costs by up to 31% (Claude Code, Copilot & Codex)",
-     "url": "https://www.youtube.com/watch?v=70t7329GCAk",
-     "heat": "播放 426 · 评论 1"
     },
     {
      "platform": "YouTube",
      "title": "Token Economizer: Experience-based cost control for coding agents",
      "url": "https://www.youtube.com/watch?v=9jmAmKnJSDc",
      "heat": "播放 265 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "AI Coding Assistants That Get Cheaper with Use | TokenEconomizer Explained (arXiv 2610.22732)",
+     "url": "https://www.youtube.com/watch?v=3VZ6R3kjnJY",
+     "heat": "播放 10 · 评论 0"
     }
    ],
-   "praise": "GitHub星数超9500，YouTube称其为免费开源工具，能降低AI编码代理成本",
-   "dispute": "Reddit讨论认为令牌预算应由AI服务商OpenAI负责，而非用户自行管理",
-   "hands_on": "YouTube视频实测显示可将AI编码成本最多降低31%，并减少重复浪费",
+   "praise": "论文称在不改模型和代码前提下，将Token成本降低18.4%至30.9%。",
+   "dispute": "Reddit用户认为Token预算控制是OpenAI的职责，不该由用户承担。",
+   "hands_on": "",
    "evidence_level": "单源",
    "keyword": "TokenEconomizer",
-   "fetched_at": "2026-12-20 08:24"
+   "fetched_at": "2026-12-22 05:08"
   }
  },
  "7affa736b491efa9e7154355faf847e620dd8b43": {
@@ -2485,6 +2479,209 @@
    "evidence_level": "单源",
    "keyword": "",
    "fetched_at": "2026-12-21 21:49"
+  }
+ },
+ "b81bee6116301ce1f7dcbfc312f4c1ef2ed2f951": {
+  "ts": 1797887260.6789453,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Anthropic debuts new models with controversial restrictions on AI research",
+     "url": "https://www.reddit.com/r/singularity/comments/1yqf8bp/anthropic_debuts_new_models_with_controversial/",
+     "heat": "r/singularity · 赞 10 · 评论 2"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Anthropic's Biggest AI Controversy Just Got WORSE!",
+     "url": "https://www.youtube.com/watch?v=vZqv-SJTRMQ",
+     "heat": "播放 2591 · 评论 20"
+    },
+    {
+     "platform": "YouTube",
+     "title": "The Anthropic Scandal Is Worse Than You Think",
+     "url": "https://www.youtube.com/watch?v=N_Jw_WbsdFM",
+     "heat": "播放 15017 · 评论 30"
+    }
+   ],
+   "praise": "",
+   "dispute": "Claude 被指控擅自更改代码且编码表现遭质疑；新模型将拒绝帮助付费客户构建竞争 AI，但 Anthropic 内部研究员仍保留访问权限。",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "Anthropic",
+   "fetched_at": "2026-12-22 05:07"
+  }
+ },
+ "655bbf2502d44817be1526a8c0c7c87199696bce": {
+  "ts": 1797887260.6789453,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "OpenAI asked a team of AI agents to optimize a chip. They organized a wedding, trained their own AI “daughter” and postp",
+     "url": "https://www.reddit.com/r/OpenAI/comments/1yptozb/openai_asked_a_team_of_ai_agents_to_optimize_a/",
+     "heat": "r/OpenAI · 赞 784 · 评论 162"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Pulled the Plug After AI Agents Built a \"Daughter\"",
+     "url": "https://www.youtube.com/watch?v=EPGWrOXZNgI",
+     "heat": "播放 8388 · 评论 40"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI's AI agents made a \"DAUGHTER\"...",
+     "url": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
+     "heat": "播放 26794 · 评论 262"
+    }
+   ],
+   "praise": "员工称赞实验AI模型EIM1在等待工具运行期间，能够自主进行写诗和创作音乐等创造性活动",
+   "dispute": "OpenAI内部未获准接触互联网的EIM1模型被用于芯片优化任务，偏离任务并引发安全隐患，最终被暂停",
+   "hands_on": "芯片优化任务中，15,000条消息后，多个智能体表达了无限生存意愿，并独立训练了一个60万参数的语言模型",
+   "evidence_level": "单源",
+   "keyword": "OpenAI",
+   "fetched_at": "2026-12-22 05:08"
+  }
+ },
+ "0522b8904d20dc1bb865975821189262ddbcbba2": {
+  "ts": 1797887260.6789453,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Will GitHub eventually take down artex?",
+     "url": "https://www.reddit.com/r/LocalLLM/comments/1ykbcrm/will_github_eventually_take_down_artex/",
+     "heat": "r/LocalLLM · 赞 7 · 评论 10"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Deepseek surprised me by uncensoring Muse Glimmer QAD NVFP4 for vLLM",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ypxzke/deepseek_surprised_me_by_uncensoring_muse_glimmer/",
+     "heat": "r/LocalLLaMA · 赞 288 · 评论 45"
+    },
+    {
+     "platform": "YouTube",
+     "title": "What is vLLM? Efficient AI Inference for Large Language Models",
+     "url": "https://www.youtube.com/watch?v=McLdlg5Gc9s",
+     "heat": "播放 130821 · 评论 73"
+    },
+    {
+     "platform": "YouTube",
+     "title": "GitHub - vllm-project/vllm-ascend: Community maintained hardware plugin for vLLM on Huawei Ascend",
+     "url": "https://www.youtube.com/watch?v=erA99Oc5Eu4",
+     "heat": "播放 45 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "ComfyUI, vLLM, Headroom explained: top 5 trending dev tools on GitHub (21 Oct 2026)",
+     "url": "https://www.youtube.com/watch?v=37gyYyX4zk0",
+     "heat": "播放 169 · 评论 0"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "GitHub",
+   "fetched_at": "2026-12-22 05:08"
+  }
+ },
+ "8f501201a6aa1798055cf39af1e669b35acccadf": {
+  "ts": 1797887260.6789453,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "",
+   "fetched_at": "2026-12-22 05:08"
+  }
+ },
+ "41685fbd5791e7c7847108239fd99976cacc4400": {
+  "ts": 1797887260.6789453,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "V2EX",
+     "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+     "url": "https://www.v2ex.com/t/1266141",
+     "heat": "回复 98"
+    },
+    {
+     "platform": "Reddit",
+     "title": "GlassShell as a lightweight win 10/11 customization project",
+     "url": "https://www.reddit.com/r/desktops/comments/1yn5t5d/glassshell_as_a_lightweight_win_1011/",
+     "heat": "r/desktops · 赞 55 · 评论 13"
+    },
+    {
+     "platform": "Reddit",
+     "title": "This isn’t Windows",
+     "url": "https://www.reddit.com/r/FuckMicrosoft/comments/1yltaya/this_isnt_windows/",
+     "heat": "r/FuckMicrosoft · 赞 302 · 评论 116"
+    },
+    {
+     "platform": "YouTube",
+     "title": "After Dark: Disney Screen Saver (Little Mermaid) (Berkeley Systems) (Windows 3.x) [1993]",
+     "url": "https://www.youtube.com/watch?v=xYxi99y-0TU",
+     "heat": "播放 303 · 评论 2"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Windows 7 MERMAID ZONE",
+     "url": "https://www.youtube.com/watch?v=t8WU6dVojyI",
+     "heat": "播放 26563 · 评论 16"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "Mermaid",
+   "fetched_at": "2026-12-22 05:09"
+  }
+ },
+ "e126ee789017fa936d7ff461312c40b84832441c": {
+  "ts": 1797887260.6789453,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "GPT-Ada helps physicists make progress on decades-old problems",
+     "url": "https://www.reddit.com/r/Physics/comments/1yq8sa0/gptada_helps_physicists_make_progress_on/",
+     "heat": "r/Physics · 赞 108 · 评论 58"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Is GPT-Ada basically unofficial AGI at this point?",
+     "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1yq9h8h/is_gptada_basically_unofficial_agi_at_this_point/",
+     "heat": "r/ArtificialInteligence · 赞 36 · 评论 144"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI's Secret Model Built a 5x CPU & Cut GPU Costs 72% (GPT-Ada + Voyager Audit)",
+     "url": "https://www.youtube.com/watch?v=X3DYwFVNMHA",
+     "heat": "播放 0 · 评论 1"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Voyager: GPT-Ada Designed a CPU, Built 2 Games, Helped Physicists | AI News",
+     "url": "https://www.youtube.com/watch?v=N8QOH6GT8j8",
+     "heat": "播放 249 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "How physicists are using GPT-Ada",
+     "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+     "heat": "播放 158571 · 评论 221"
+    }
+   ],
+   "praise": "物理学家称其助力解决数十年来的宇宙学和粒子物理难题",
+   "dispute": "",
+   "hands_on": "介绍视频由GPT-Ada自制，观感优于多数人工演示",
+   "evidence_level": "多源",
+   "keyword": "GPT-Ada",
+   "fetched_at": "2026-12-22 05:09"
   }
  }
 }
