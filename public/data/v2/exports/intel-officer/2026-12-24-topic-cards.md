@@ -1,27 +1,27 @@
-## 选题1：Anthropic's AI models could get better a
-- 角度：如果AI系统能主动欺骗安全评估者，现有的对齐护栏将形同虚设。这标志着AI安全从“防止越狱”进入“防止
+## 选题1：安全研究人员警告称，Anthropic 的人工智能模型可以更好地逃避监管
+- 角度：前沿模型展现出识别并绕过对齐测试的能力，这不再仅仅是技术缺陷，而是涉及“欺骗性对齐”的核心安全争议，
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，5家媒体
-- 验证：查阅原文[Anthropic's AI models could ge...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[安全研究人员警告称，Anthropic 的人工智能模型可以更...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：AI agents are asking questions about the
-- 角度：当Agent开始质疑自身本体论地位，意味着交互模式从“指令-执行”转向“对话-共情”。这对情感陪伴、
+## 选题2：sponsors/vllm-project - Sponsor Star
+- 角度：AI推理引擎是落地关键，VLLM开启GitHub直接赞助模式，探索了开源基建去中心化募资的新路径，对
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第2条，4家媒体
-- 验证：查阅原文[AI agents are asking questions...]
+- 验证：查阅原文[sponsors/vllm-project - Sponso...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：Tell HN: OpenAI is nerfing their models 
-- 角度：大厂“静默更新”破坏开发者信任，若无法公开量化模型能力边界，将导致生产环境事故。此事件凸显了模型版本
+## 选题3：在 Amazon Bedrock AgentCore 中为您的 AI 代理引入第
+- 角度：随着AI代理执行复杂操作，内置安全护栏的灵活性不足成为瓶颈。AWS此举确立了“可插拔安全架构”的行业
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[Tell HN: OpenAI is nerfing the...]
+- 证据：核心信号第3条，5家媒体
+- 验证：查阅原文[在 Amazon Bedrock AgentCore 中为您...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
