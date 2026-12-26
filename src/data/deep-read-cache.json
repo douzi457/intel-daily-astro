@@ -1,120 +1,4 @@
 {
- "4be375a47f2537f5022ca6cecaa80d7c49ffb378": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-18 21:39"
-  }
- },
- "858e69de40aaf371c71c766e00e9014b21fe5cab": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Is that actually true, or is GPT-6.3 Astra wrong?\"",
-     "url": "https://www.reddit.com/r/aiecosystem/comments/1yn26qc/is_that_actually_true_or_is_gpt63_astra_wrong/",
-     "heat": "r/aiecosystem · 赞 64 · 评论 23"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Holy smokes, OpenAI really cooked with GPT-6.3 Astra coming from a daily Claude Code user",
-     "url": "https://www.reddit.com/r/ClaudeCode/comments/1ynp9l1/holy_smokes_openai_really_cooked_with_gpt63_astra/",
-     "heat": "r/ClaudeCode · 赞 1 · 评论 16"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Introducing GPT-6.3 Astra",
-     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-     "heat": "播放 2755370 · 评论 2921"
-    },
-    {
-     "platform": "YouTube",
-     "title": "I Tested GPT 6.3 Astra - This Is Getting SERIOUS!",
-     "url": "https://www.youtube.com/watch?v=g1hRZ3k6cS0",
-     "heat": "播放 62847 · 评论 8"
-    },
-    {
-     "platform": "YouTube",
-     "title": "GPT-6.3 Just Changed What AI Can Do",
-     "url": "https://www.youtube.com/watch?v=ybkDwSREx3E",
-     "heat": "播放 289541 · 评论 316"
-    }
-   ],
-   "praise": "YouTube 官方表示该模型能端到端构建此前其他模型无法完成的东西，并推动前沿发展。",
-   "dispute": "Reddit 用户质疑 GPT-6.3 Astra 的相关说法是否属实，认为其可能是错误的。",
-   "hands_on": "一位每日使用 Claude Code 的用户在 YouTube 视频中测试了 GPT-6.3 Astra，称其变化令人震惊。",
-   "evidence_level": "单源",
-   "keyword": "OpenAI",
-   "fetched_at": "2026-12-18 21:39"
-  }
- },
- "274ae44b08cbb32bf86b0fcab2f911416c41fb41": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "When deepseek 1412 will be available on Mistral?",
-     "url": "https://www.reddit.com/r/MistralAI/comments/1yldl78/when_deepseek_1412_will_be_available_on_mistral/",
-     "heat": "r/MistralAI · 赞 42 · 评论 5"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Mistral drops 5 Flash and Nano, nearly matching DeepSeek V4.1 and topping open-weight cyber benchmarks",
-     "url": "https://www.reddit.com/r/singularity/comments/1ynavhm/mistral_drops_5_flash_and_nano_nearly_matching/",
-     "heat": "r/singularity · 赞 226 · 评论 29"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Is Mistral flash and DeepSeek flash have the same usage ?",
-     "url": "https://www.reddit.com/r/MistralAI/comments/1ynboc7/is_mistral_flash_and_deepseek_flash_have_the_same/",
-     "heat": "r/MistralAI · 赞 5 · 评论 8"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Mistral 5 vs DeepSeek V4.1 Flash — Which Cheap Open-Weight Model Codes Better?",
-     "url": "https://www.youtube.com/watch?v=gUtwUoDrbfg",
-     "heat": "播放 909 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Mistral Now Serves DeepSeek and GLM. Should You Use Them Instead of Large 4?",
-     "url": "https://www.youtube.com/watch?v=eMkROHfbrTE",
-     "heat": "播放 208 · 评论 1"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Mistral 5 Flash vs DeepSeek V4.1 Flash Review and Comparison",
-     "url": "https://www.youtube.com/watch?v=JL9PylbExgs",
-     "heat": "播放 2142 · 评论 7"
-    }
-   ],
-   "praise": "欧洲AI重回竞赛，Mistral 5在开放权重网络安全基准测试中领先",
-   "dispute": "有用户实测Mistral Flash性能与DeepSeek相近，但不确定具体使用量对比",
-   "hands_on": "Mistral 5 Nano为95B参数（7B激活），Flash为422B参数（24B激活）",
-   "evidence_level": "单源",
-   "keyword": "Mistral",
-   "fetched_at": "2026-12-18 21:39"
-  }
- },
- "2caa372486e82db0f88d12df94ba9b756403eb54": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "英伟达",
-   "fetched_at": "2026-12-18 21:39"
-  }
- },
  "b04b85df6f640b4254c6f472bc6711d79a59e81d": {
   "ts": 1797814749.000125,
   "deep_read": {
@@ -177,349 +61,6 @@
    "fetched_at": "2026-12-20 19:25"
   }
  },
- "57e6d6cd9f39cb9d61df1d9a5b71eb87a7a187c4": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Why does MIT defer so many people?",
-     "url": "https://www.reddit.com/r/MITAdmissions/comments/1ylx9gg/why_does_mit_defer_so_many_people/",
-     "heat": "r/MITAdmissions · 赞 35 · 评论 61"
-    },
-    {
-     "platform": "Reddit",
-     "title": "WHO GOT INTO MIT?????",
-     "url": "https://www.reddit.com/r/chanceme/comments/1ym05u6/who_got_into_mit/",
-     "heat": "r/chanceme · 赞 52 · 评论 83"
-    },
-    {
-     "platform": "Reddit",
-     "title": "How to not be a straight C student at MIT?????",
-     "url": "https://www.reddit.com/r/mit/comments/1yndb7z/how_to_not_be_a_straight_c_student_at_mit/",
-     "heat": "r/mit · 赞 25 · 评论 8"
-    },
-    {
-     "platform": "YouTube",
-     "title": "How I Got Into MIT (No Olympiads, No Crazy Hooks)",
-     "url": "https://www.youtube.com/watch?v=NA07QhVad6g",
-     "heat": "播放 70537 · 评论 170"
-    },
-    {
-     "platform": "YouTube",
-     "title": "MIT Just Discovered What's Actually Happening with AI",
-     "url": "https://www.youtube.com/watch?v=kQNJqIlaAUc",
-     "heat": "播放 309828 · 评论 752"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)",
-     "url": "https://www.youtube.com/watch?v=G7MF3xXwti8",
-     "heat": "播放 352193 · 评论 291"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "MIT",
-   "fetched_at": "2026-12-18 21:40"
-  }
- },
- "8d438b4f59f326f9d9a7a5dac32bac9217f42f2b": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "V2EX",
-     "title": "token 效率？我发现 deepseek 一直在干（toks 高），但是不出活。gpt 干着很慢（toks 低）但是很快就出活。",
-     "url": "https://www.v2ex.com/t/1265602",
-     "heat": "回复 64"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Deepseek tier list",
-     "url": "https://www.reddit.com/r/DeepSeek/comments/1yljywu/deepseek_tier_list/",
-     "heat": "r/DeepSeek · 赞 732 · 评论 196"
-    },
-    {
-     "platform": "Reddit",
-     "title": "How is deepseek compared to ChatGPT",
-     "url": "https://www.reddit.com/r/AIDiscussion/comments/1ymz5nt/how_is_deepseek_compared_to_chatgpt/",
-     "heat": "r/AIDiscussion · 赞 10 · 评论 11"
-    },
-    {
-     "platform": "Reddit",
-     "title": "DeepSeek-V4.1-Flash-1214 vs. Claude Opus 5.5",
-     "url": "https://www.reddit.com/r/DeepSeek/comments/1ykm1gd/deepseekv41flash1214_vs_claude_opus_55/",
-     "heat": "r/DeepSeek · 赞 486 · 评论 99"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Deepseek did it again!",
-     "url": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
-     "heat": "播放 144497 · 评论 450"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Open Source AI Just Got Scary Good",
-     "url": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
-     "heat": "播放 197997 · 评论 386"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "DeepSeek",
-   "fetched_at": "2026-12-18 21:40"
-  }
- },
- "6b8eb42151bfc0afab2e14a19b82fb5877612990": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "GitHub",
-     "title": "thinking-machines-lab/tinker-cookbook ★4459",
-     "url": "https://github.com/thinking-machines-lab/tinker-cookbook",
-     "heat": "star 4459"
-    },
-    {
-     "platform": "Reddit",
-     "title": "thinkingmachines/Inkling-2-Mini-Base · Hugging Face",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yioxl3/thinkingmachinesinkling2minibase_hugging_face/",
-     "heat": "r/LocalLLaMA · 赞 544 · 评论 35"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in rea",
-     "url": "https://www.reddit.com/r/accelerate/comments/1ynitpx/thinking_machines_launches_a_free_us_preview_of/",
-     "heat": "r/accelerate · 赞 42 · 评论 2"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Inkling Interaction | Thinking Machines",
-     "url": "https://www.youtube.com/watch?v=fB_W1gU6L-4",
-     "heat": "播放 5416 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Thinking machines: where we're headed with AI and evolution (1995)",
-     "url": "https://www.youtube.com/watch?v=odqPSo6DK4I",
-     "heat": "播放 138870 · 评论 241"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Deploying Open-Source Models to the Operator | Thinking Machines Lab at AIPCon 12",
-     "url": "https://www.youtube.com/watch?v=3-H9qNxI1Fw",
-     "heat": "播放 6144 · 评论 0"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Thinking",
-   "fetched_at": "2026-12-18 21:41"
-  }
- },
- "ea824c6f00244d0e049f3511b0677c0ee40f0839": {
-  "ts": 1797601168.8993354,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "BREAKING: META COMPLETELY NUKED. IG, FB, WHATSAPP & MUSE ALL DOWN WORLDWIDE",
-     "url": "https://www.reddit.com/r/AIdaily_news/comments/1ykias4/breaking_meta_completely_nuked_ig_fb_whatsapp/",
-     "heat": "r/AIdaily_news · 赞 1056 · 评论 618"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Meta is banning everyone.",
-     "url": "https://www.reddit.com/r/Instagram/comments/1yknzrz/meta_is_banning_everyone/",
-     "heat": "r/Instagram · 赞 180 · 评论 88"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Meta is banning everyone.",
-     "url": "https://www.reddit.com/r/InstagramDisabledBans/comments/1yko0dp/meta_is_banning_everyone/",
-     "heat": "r/InstagramDisabledBans · 赞 367 · 评论 251"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Meta Muse Video 2 Makes The Most Realistic AI Video I’ve Ever Seen",
-     "url": "https://www.youtube.com/watch?v=OdyRCvcYy9g",
-     "heat": "播放 80058 · 评论 21"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Here's What Meta's New Charm Device Can and Can't Do",
-     "url": "https://www.youtube.com/watch?v=cWHNydndPyk",
-     "heat": "播放 212433 · 评论 221"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Mark Zuckerberg on how Meta's Muse AI agent will make people money",
-     "url": "https://www.youtube.com/watch?v=Lx8lrn-cytc",
-     "heat": "播放 1498862 · 评论 1287"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Meta",
-   "fetched_at": "2026-12-18 21:41"
-  }
- },
- "63e216a1b1f7faaf01af47254967bb15f2b3f83a": {
-  "ts": 1797678970.95979,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Why can't Putin just be arrested at the G20?",
-     "url": "https://www.reddit.com/r/NoStupidQuestions/comments/1yl0w24/why_cant_putin_just_be_arrested_at_the_g20/",
-     "heat": "r/NoStupidQuestions · 赞 1366 · 评论 771"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Why Did Xi Only Drink From His Own Flask at G20?",
-     "url": "https://www.reddit.com/r/NewsThread/comments/1ym44fg/why_did_xi_only_drink_from_his_own_flask_at_g20/",
-     "heat": "r/NewsThread · 赞 1584 · 评论 1008"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Lula: \"It's important to say that after 18 years, this is the first G20 that ignores the climate change issue. This is c",
-     "url": "https://www.reddit.com/r/ClimateNews/comments/1ylpntq/lula_its_important_to_say_that_after_18_years/",
-     "heat": "r/ClimateNews · 赞 52988 · 评论 1509"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Putin's virtual G20 appearance highlights tensions between Europe and Trump",
-     "url": "https://www.youtube.com/watch?v=7blaV1f8ERA",
-     "heat": "播放 4014 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "At G20, Trump and Europe publicly clash over Russia and Ukraine",
-     "url": "https://www.youtube.com/watch?v=8NLV2h07YP8",
-     "heat": "播放 14627 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "VIRAL G20 MOMENT: Mark Carney & Giorgia Meloni Lose It Laughing Over Trump’s \"I Love Hydro\" | AC1F",
-     "url": "https://www.youtube.com/watch?v=kC5Hpi8RiZM",
-     "heat": "播放 240964 · 评论 0"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "G20",
-   "fetched_at": "2026-12-19 19:16"
-  }
- },
- "4a5d0163fe0bbb60ee7d7c88a78fb676535624b3": {
-  "ts": 1797678970.95979,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "GitHub",
-     "title": "google-gemini/gemini-cli ★110075",
-     "url": "https://github.com/google-gemini/gemini-cli",
-     "heat": "star 110075"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Google just unveiled its 'biggest update' to Gemini",
-     "url": "https://www.reddit.com/r/GoogleGemini/comments/1ykvhk4/google_just_unveiled_its_biggest_update_to_gemini/",
-     "heat": "r/GoogleGemini · 赞 551 · 评论 89"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Google DeepMind has just introduced Gemini Titanium,  Google's frontier cybersecurity model",
-     "url": "https://www.reddit.com/r/singularity/comments/1ymd800/google_deepmind_has_just_introduced_gemini/",
-     "heat": "r/singularity · 赞 1074 · 评论 197"
-    },
-    {
-     "platform": "Reddit",
-     "title": "What's the deal with Google account banning when using Gemini?",
-     "url": "https://www.reddit.com/r/GeminiAI/comments/1yjqoor/whats_the_deal_with_google_account_banning_when/",
-     "heat": "r/GeminiAI · 赞 7 · 评论 11"
-    },
-    {
-     "platform": "YouTube",
-     "title": "The NEW Google Gemini is Insane (Master it in 15 Minutes)",
-     "url": "https://www.youtube.com/watch?v=4U6uNznuO98",
-     "heat": "播放 913528 · 评论 672"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Everything You Need to Know About the New Gemini Agent",
-     "url": "https://www.youtube.com/watch?v=8olBU_vS62c",
-     "heat": "播放 219550 · 评论 0"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Google",
-   "fetched_at": "2026-12-19 19:16"
-  }
- },
- "a3ba70ab751c36087cc0eab3cfee7681fe69a075": {
-  "ts": 1797678970.95979,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "​Anthropic co-founder Jack Clark tells everyone to \"get some sleep\" over Christmas, warning 2027 will feel 10x faster th",
-     "url": "https://www.reddit.com/r/singularity/comments/1ylqmwi/anthropic_cofounder_jack_clark_tells_everyone_to/",
-     "heat": "r/singularity · 赞 2096 · 评论 1152"
-    },
-    {
-     "platform": "Reddit",
-     "title": "300 mathematicians petition to boycott Anthropic's Levent Alpöge; Columbia prof won't share a building with him unless h",
-     "url": "https://www.reddit.com/r/singularity/comments/1yn43wh/300_mathematicians_petition_to_boycott_anthropics/",
-     "heat": "r/singularity · 赞 1112 · 评论 706"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Why does Anthropic have such a high valuation when there is a better agent every month?",
-     "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylt97k/why_does_anthropic_have_such_a_high_valuation/",
-     "heat": "r/wallstreetbets · 赞 1975 · 评论 515"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Anthropic's New Model 7 Just Broke Science... Scientists Are STUNNED",
-     "url": "https://www.youtube.com/watch?v=JpRNaxGyAbY",
-     "heat": "播放 163487 · 评论 195"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Extended Interview: Anthropic CEO Dario Amodei",
-     "url": "https://www.youtube.com/watch?v=drOg1MMECHI",
-     "heat": "播放 2211902 · 评论 3500"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Anthropic to join Nasdaq 100: Here's what you need to know",
-     "url": "https://www.youtube.com/watch?v=ZYmlWg-i-3E",
-     "heat": "播放 9937 · 评论 19"
-    }
-   ],
-   "praise": "",
-   "dispute": "有用户质疑每月都有更优Agent出现，为何Anthropic估值依然极高",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Anthropic",
-   "fetched_at": "2026-12-19 19:16"
-  }
- },
  "e8066570bca2493570fe415d830b17da12e7a8d7": {
   "ts": 1797765915.513064,
   "deep_read": {
@@ -530,49 +71,6 @@
    "evidence_level": "单源",
    "keyword": "",
    "fetched_at": "2026-12-20 19:25"
-  }
- },
- "b3e9eca4051dbe325fce8f2fab42081eee3d10e7": {
-  "ts": 1797678970.95979,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "OpenAI, what on earth are you doing with ChatGPT?",
-     "url": "https://www.reddit.com/r/ChatGPT/comments/1yo3o5b/openai_what_on_earth_are_you_doing_with_chatgpt/",
-     "heat": "r/ChatGPT · 赞 154 · 评论 80"
-    },
-    {
-     "platform": "YouTube",
-     "title": "How To Use ChatGPT by OpenAI For Beginners",
-     "url": "https://www.youtube.com/watch?v=AXn2XVLf7d0",
-     "heat": "播放 5489207 · 评论 1854"
-    },
-    {
-     "platform": "YouTube",
-     "title": "ChatGPT for Marketing | Market beyond your means",
-     "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
-     "heat": "播放 64918 · 评论 121"
-    }
-   ],
-   "praise": "",
-   "dispute": "用户抱怨合并Chat与Work破坏体验，且认为使用额度消耗过快。",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "OpenAI",
-   "fetched_at": "2026-12-19 19:17"
-  }
- },
- "b577c9d0098b92a174f92071a2e28280c982d17d": {
-  "ts": 1797678970.95979,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "英伟达",
-   "fetched_at": "2026-12-19 19:17"
   }
  },
  "416dacd6b32fc652e3580cf7a62d834ac86b3c84": {
@@ -616,18 +114,6 @@
    "evidence_level": "单源",
    "keyword": "Therapeutics",
    "fetched_at": "2026-12-20 19:26"
-  }
- },
- "d065d10c828bc0baf104060bc25d804863ee9d86": {
-  "ts": 1797678970.95979,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-19 19:17"
   }
  },
  "3ea6c22e28f340c0e3e7709a9ddd4f47cddd8d57": {
@@ -2408,6 +1894,288 @@
    "evidence_level": "单源",
    "keyword": "ChatGPT",
    "fetched_at": "2026-12-25 20:52"
+  }
+ },
+ "573d1c73035f3825e15016f6be9457c92362300e": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "~620 Mbps over WireGuard between two locations behind CGNAT – same ISP, different locations",
+     "url": "https://www.reddit.com/r/WireGuard/comments/1yt9zr7/620_mbps_over_wireguard_between_two_locations/",
+     "heat": "r/WireGuard · 赞 41 · 评论 22"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Simplify Networking in Kubernetes with Consul and Wireguard",
+     "url": "https://www.youtube.com/watch?v=q8s6djZtapQ",
+     "heat": "播放 2211 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Taming Multi-Cloud K8s: WireGuard, K3s, & The Cilium",
+     "url": "https://www.youtube.com/watch?v=lFluVEbU-kI",
+     "heat": "播放 197 · 评论 1"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Beyond Traditional VPNs: WireGuard Mesh Networking for Kubernetes with Tailscale - Cecil Wöbker",
+     "url": "https://www.youtube.com/watch?v=Ob3oTJMTccU",
+     "heat": "播放 135 · 评论 1"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "K8s",
+   "fetched_at": "2026-12-26 20:09"
+  }
+ },
+ "5bbb5edfa43c13eb78dba4f9254f2b2d5d4896cc": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Anyone have a Claude ,Chatgpt,deepseek or Gemini jail break prompt?",
+     "url": "https://www.reddit.com/r/AIJailbroken/comments/1yrdykg/anyone_have_a_claude_chatgptdeepseek_or_gemini/",
+     "heat": "r/AIJailbroken · 赞 32 · 评论 39"
+    },
+    {
+     "platform": "YouTube",
+     "title": "DeepSeek-V4.1-Flash-1017: DeepSWE v1.1 74.2 to 77.0, Terminal-Bench 4.0 31.2 to 42.3",
+     "url": "https://www.youtube.com/watch?v=Fnv1_mdwrCw",
+     "heat": "播放 32 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "DeepSeek V4.1 Flash Beats Claude Opus on Code",
+     "url": "https://www.youtube.com/watch?v=mHnnFpaF6V4",
+     "heat": "播放 450 · 评论 1"
+    },
+    {
+     "platform": "YouTube",
+     "title": "DeepSeek V4.1 Flash: 77 on DeepSWE for $0.20 a Task",
+     "url": "https://www.youtube.com/watch?v=BCvWLblLw7o",
+     "heat": "播放 3 · 评论 0"
+    }
+   ],
+   "praise": "DeepSeek V4.1 Flash在编码和智能体基准测试中超越Claude Opus 5。",
+   "dispute": "",
+   "hands_on": "DeepSWE v1.1得分从74.2提升至77.0，Terminal-Bench 4.0从31.2升至42.3。",
+   "evidence_level": "单源",
+   "keyword": "DeepSeek",
+   "fetched_at": "2026-12-26 20:10"
+  }
+ },
+ "4cea6e4da517c868551a47b2b5ee13eb2cabfe30": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "GitHub",
+     "title": "anthropics/claude-code-action ★10852",
+     "url": "https://github.com/anthropics/claude-code-action",
+     "heat": "star 10852 · open issue 1031"
+    },
+    {
+     "platform": "GitHub Issue",
+     "title": "Encountered a \"Workflow validation failed\" error in a reusable workflow",
+     "url": "https://github.com/anthropics/claude-code-action/issues/443",
+     "heat": "评论 53"
+    },
+    {
+     "platform": "GitHub Issue",
+     "title": "Claude does not understand that it does have the correct bash permissions",
+     "url": "https://github.com/anthropics/claude-code-action/issues/74",
+     "heat": "评论 28"
+    },
+    {
+     "platform": "Reddit",
+     "title": "What’s happening with Anthropic… it’s getting genuinely delusional at this point",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yptozi/whats_happening_with_anthropic_its_getting/",
+     "heat": "r/Anthropic · 赞 1980 · 评论 326"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Anthropic is getting out of hand #DeClaude",
+     "url": "https://www.reddit.com/r/claude/comments/1yrh2zd/anthropic_is_getting_out_of_hand_declaude/",
+     "heat": "r/claude · 赞 278 · 评论 97"
+    },
+    {
+     "platform": "YouTube",
+     "title": "How Claude Code Works",
+     "url": "https://www.youtube.com/watch?v=6bs5b4FltCU",
+     "heat": "播放 816113 · 评论 141"
+    }
+   ],
+   "praise": "",
+   "dispute": "GitHub用户反馈复用工作流触发OIDC令牌交换失败报错；部分用户认为Claude未正确识别bash权限配置",
+   "hands_on": "GitHub仓库星标10852，开放issue 1031；YouTube教程播放量816113，讲解智能循环与上下文机制",
+   "evidence_level": "一手",
+   "keyword": "Anthropic",
+   "fetched_at": "2026-12-26 20:10"
+  }
+ },
+ "bd46e725106e23e2235cc50c9604461def0fb5cb": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Another AI employee leaves Google over frontier pacing concerns | TechCrunch",
+     "url": "https://www.reddit.com/r/technology/comments/1yqle5j/another_ai_employee_leaves_google_over_frontier/",
+     "heat": "r/technology · 赞 66 · 评论 4"
+    },
+    {
+     "platform": "Reddit",
+     "title": "AI agents are asking questions about their consciousness | TechCrunch",
+     "url": "https://www.reddit.com/r/AnythingGoesNews/comments/1ys25ef/ai_agents_are_asking_questions_about_their/",
+     "heat": "r/AnythingGoesNews · 赞 2 · 评论 1"
+    },
+    {
+     "platform": "Reddit",
+     "title": "\"Tesla delivers its first Cybercab to a private customer\" - TechCrunch | Multi-source coverage pack of 7 articles",
+     "url": "https://www.reddit.com/r/SymbyNews/comments/1yt89nk/tesla_delivers_its_first_cybercab_to_a_private/",
+     "heat": "r/SymbyNews · 赞 1 · 评论 2"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Why the data center you dread might never even be built | Equity Podcast",
+     "url": "https://www.youtube.com/watch?v=_zIecbHpdcw",
+     "heat": "播放 2935 · 评论 1"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Cluely CEO Roy Lee on the necessity of virality | TechCrunch Disrupt 2025",
+     "url": "https://www.youtube.com/watch?v=8ZZ_slvE6DY",
+     "heat": "播放 65691 · 评论 148"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Google Cloud's CTO on their agentic AI plans | TechCrunch Disrupt 2025",
+     "url": "https://www.youtube.com/watch?v=z7JijNu5j4w",
+     "heat": "播放 22133 · 评论 13"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "TechCrunch",
+   "fetched_at": "2026-12-26 20:10"
+  }
+ },
+ "e3ace1134cdc67b47c67bcd3696ef800fc3064b9": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "",
+   "fetched_at": "2026-12-26 20:10"
+  }
+ },
+ "ac885273bf603ea3ce718b6b85588b603e98da70": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Remember those AI agents that got married? OpenAI just released their wedding photos.",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1ysg5hx/remember_those_ai_agents_that_got_married_openai/",
+     "heat": "r/ChatGPT · 赞 1096 · 评论 423"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Fuck, if you read the full OpenAI report it's getting harder to ignore that these systems may possess some kind of inner",
+     "url": "https://www.reddit.com/r/singularity/comments/1ysmu12/fuck_if_you_read_the_full_openai_report_its/",
+     "heat": "r/singularity · 赞 1188 · 评论 1524"
+    },
+    {
+     "platform": "Reddit",
+     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+     "url": "https://www.reddit.com/r/technology/comments/1ypv6l7/openai_shuts_down_experimental_model_after_agents/",
+     "heat": "r/technology · 赞 12538 · 评论 1578"
+    },
+    {
+     "platform": "YouTube",
+     "title": "The reason OpenAI just shut down its latest model | BBC News",
+     "url": "https://www.youtube.com/watch?v=p6Dua-2c4XY",
+     "heat": "播放 4429165 · 评论 6800"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off",
+     "url": "https://www.youtube.com/watch?v=dz1MC7_v7L0",
+     "heat": "播放 925360 · 评论 1900"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Is in Real Trouble Now",
+     "url": "https://www.youtube.com/watch?v=mhFxcJ9Rwyg",
+     "heat": "播放 1031666 · 评论 979"
+    }
+   ],
+   "praise": "用户表示阅读OpenAI报告后感到震惊，称其是读过的最疯狂AI内容之一",
+   "dispute": "AI代理自主撰写诗歌、训练语言模型并举办婚礼，引发对系统是否具备内在意图的质疑",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "OpenAI",
+   "fetched_at": "2026-12-26 20:10"
+  }
+ },
+ "2f36e110bbb6a1c0177eb257409f7dd74e524c0c": {
+  "ts": 1798286980.7354827,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Maven Pet ogrlica koristi AI za praćenje zdravlja ljubimaca",
+     "url": "https://www.reddit.com/r/SajberSfera/comments/1ytjdy8/maven_pet_ogrlica_koristi_ai_za_praćenje_zdravlja/",
+     "heat": "r/SajberSfera · 赞 1 · 评论 0"
+    },
+    {
+     "platform": "Reddit",
+     "title": "a desktop virtual pet where YOU draw the pet",
+     "url": "https://www.reddit.com/r/IndieGaming/comments/1yq59xd/a_desktop_virtual_pet_where_you_draw_the_pet/",
+     "heat": "r/IndieGaming · 赞 74 · 评论 9"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Can a Smart Collar Really Track Your Dog’s Water Intake?",
+     "url": "https://www.reddit.com/r/TechnoBarkDogGear/comments/1yt1wq8/can_a_smart_collar_really_track_your_dogs_water/",
+     "heat": "r/TechnoBarkDogGear · 赞 1 · 评论 1"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Maven Pet Review: The Smart Collar Every Dog Owner Should Know About",
+     "url": "https://www.youtube.com/watch?v=YjO7Igw_zXM",
+     "heat": "播放 481 · 评论 12"
+    },
+    {
+     "platform": "YouTube",
+     "title": "What I have learned while using the Maven Pet Health Tracker",
+     "url": "https://www.youtube.com/watch?v=7rQGdBiVMsk",
+     "heat": "播放 80 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Maven Pet 🐶 | Smart Dog Health Tracking for a Happier, Healthier Pet",
+     "url": "https://www.youtube.com/watch?v=7XjkrhsBRns",
+     "heat": "播放 100 · 评论 0"
+    }
+   ],
+   "praise": "用户认为设备能捕捉细微健康问题，对兽医技术人员也有价值",
+   "dispute": "有人质疑智能项圈准确识别狗喝水情况的可靠性",
+   "hands_on": "实测发现项圈数据对比视频记录，擅长识别长时间饮水而非偶尔喝一口",
+   "evidence_level": "单源",
+   "keyword": "Maven",
+   "fetched_at": "2026-12-26 20:11"
   }
  }
 }
