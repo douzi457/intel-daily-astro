@@ -1,27 +1,27 @@
-## 选题1：询问 HN：Anthropic 是否使用选择退出的 Claude 轨迹来构建 R
-- 角度：Agent数据飞轮依赖用户轨迹，若退出用户数据仍被用于RL训练，将动摇开源Agent生态的信任基础。
+## 选题1：sponsors/BerriAI - Sponsor Star
+- 角度：n8n是当前AI Agent落地的首选工作流工具，BerriAI作为其AI层核心维护者，其Spons
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，1家媒体
-- 验证：查阅原文[询问 HN：Anthropic 是否使用选择退出的 Clau...]
-- 风险：发布时间未知，需核实
-- 形式：实测教程
-
----
-
-## 选题2：sponsors/BerriAI - Sponsor Star
-- 角度：开源Agent项目普遍面临资金断流风险，Sponsor Star机制若跑通，将解决中小团队维护核心工
-- 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，2家媒体
+- 证据：核心信号第1条，2家媒体
 - 验证：查阅原文[sponsors/BerriAI - Sponsor Sta...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：在 Amazon Bedrock AgentCore 中为您的 AI 代理引入第
-- 角度：Agent行为不可控是企业落地最大阻力，第三方护栏标准化集成路径将加速Agent在金融、医疗等高合规
+## 选题2：在 Amazon Bedrock AgentCore 中为您的 AI 代理引入第
+- 角度：Agent的安全性是当前企业级落地的最大阻碍。AWS通过开放AgentCore接口接入第三方护栏，标
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第3条，5家媒体
+- 证据：核心信号第2条，5家媒体
 - 验证：查阅原文[在 Amazon Bedrock AgentCore 中为您...]
+- 风险：发布时间未知，需核实
+- 形式：实测教程
+
+---
+
+## 选题3：DeepSeek-V4.1-Flash 上 NVIDIA GPU 和 Atlas
+- 角度：推理精度一致性是大规模部署LLM的基石。vLLM实现跨国产/国际芯片的零不匹配，打破了'国产芯片只能
+- 适合谁：AI开发者、技术决策者
+- 证据：核心信号第3条，2家媒体
+- 验证：查阅原文[DeepSeek-V4.1-Flash 上 NVIDIA G...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
