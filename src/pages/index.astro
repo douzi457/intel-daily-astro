@@ -229,7 +229,7 @@ const catEntries = [...catCounts.entries()]
   .cat-pill:hover { color: var(--color-text-primary); }
   .rail-terms a.rail-term { color: var(--ink); text-decoration: none; }
   .rail-terms a.rail-term:hover { color: var(--accent); }
-  .hidden { display: none !important; }
+  :global(.entry-item.hidden) { display: none !important; } /* 动态加载条目无 astro cid，必须全局 */
   @media (max-width: 640px) {
     .page-wrap { padding: 0 0 40px; }
     .featured-subgrid { grid-template-columns: 1fr; }
