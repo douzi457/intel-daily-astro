@@ -79,6 +79,8 @@ const y = v4Date.slice(0,4);
 const m = parseInt(v4Date.slice(5,7)).toString();
 const d = parseInt(v4Date.slice(8,10)).toString();
 const displayDate = `${y}年${m}月${d}日`;
+const weekday = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'][new Date(v4Date + 'T12:00:00+08:00').getDay()];
+const CAT_LABEL: Record<string,string> = { 'AI/Frontier':'AI 前沿', 'International Tech':'国际科技', 'Chinese Tech':'中文科技', 'International News':'国际新闻', 'Chinese News':'中文新闻', 'Chinese Hot Search':'中文热搜', 'Community':'社区', 'Finance':'财经' };
 
 // 日报日期 vs 最近成功更新：generated_at 是管线写的北京时间，直接取 HH:MM，不做时区换算
 const updatedHM = (v4Data as any)?.generated_at ? String((v4Data as any).generated_at).slice(11, 16) : '';
@@ -120,7 +122,6 @@ for (const it of featuredPool) {
 }
 const featuredUrls = new Set(topFeatured.map(it => it.url));
 // 分类按钮计数与点击可见同一口径：当日条目排除精选后按 category 计数
-// （by_category 是管线全量，与首页可见池差几十条，按钮不能用它计数）
 const catCounts = new Map<string, number>();
 for (const it of todayItems) {
   if (featuredUrls.has(it.url)) continue;
@@ -131,6 +132,14 @@ const catOrder = v4Data?.by_category ? Object.keys(v4Data.by_category) : [];
 const catEntries = [...catCounts.entries()]
   .filter(([, n]) => n > 0)
   .sort((a, b) => (catOrder.indexOf(a[0]) + 1 || 99) - (catOrder.indexOf(b[0]) + 1 || 99));
+
+// DailyHot 式分组网格：当日条目按 category 分组，每组按展示分取前 8（2026-12-28 A 方向落地）
+const CAT_ORDER = ['AI/Frontier','International Tech','Chinese Tech','International News','Chinese News','Chinese Hot Search','Community','Finance'];
+const catGroups = CAT_ORDER.map(cat => {
+  const list = todayItems.filter(i => (i as any).category === cat)
+    .sort((a, b) => displayScore(b) - displayScore(a));
+  return { cat, label: CAT_LABEL[cat] || cat, count: list.length, top: list.slice(0, 8) };
+}).filter(g => g.count > 0);
 ---
 
 <BaseLayout title="今日 AI 与科技情报 · 豆子实验室 · 每日情报" description="看清今天的关键变化，找到值得追踪的线索。每日精选 AI 与科技情报，带来源、可核对。" lang="zh-CN" ogImage="/og/today.png" alternates={[{ lang: 'en', href: `${SITE.url}/en/` }]}>
@@ -138,28 +147,64 @@ const catEntries = [...catCounts.entries()]
   /* token 见 src/styles/tokens.css（全站唯一来源） */
   body { background: var(--bg); color: var(--ink); font-family: 'Geist Sans', -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; line-height: 1.65; -webkit-font-smoothing: antialiased; }
   .page-wrap { max-width: 100%; margin: 0; padding: 0; }
-  /* 标题区：紧凑，不做占半屏的宣传横幅 */
-  .title-block { padding: var(--spacing-6) 0 var(--spacing-4); border-bottom: 1px solid var(--line); margin-bottom: var(--spacing-4); }
-  .title-block h1 { font-size: clamp(26px, 4vw, 36px); font-weight: 800; color: var(--text-h); letter-spacing: var(--letter-spacing-tight); line-height: 1.25; }
-  .title-block .subtitle { font-size: 15px; color: var(--text-p); margin-top: 8px; line-height: 1.65; }
-  .title-block .dateline { font-size: 13px; color: var(--text-m); margin-top: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
-  .title-block .stats-line { font-size: 13px; color: var(--text-m); margin-top: 4px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  /* A 报纸刊头（2026-12-28）：大刊名 + 粗黑线 + 导航行 */
+  .title-block { padding: 26px 0 0; margin-bottom: 4px; }
+  .masthead { display: flex; align-items: flex-end; justify-content: space-between; gap: 22px; flex-wrap: wrap; border-bottom: 6px solid var(--ink); padding-bottom: 14px; }
+  .masthead-name { font-family: "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif; font-size: clamp(52px, 8vw, 88px); font-weight: 900; line-height: 1; letter-spacing: .04em; color: var(--ink); }
+  .masthead-date { text-align: right; font-size: 14px; color: var(--text-p); line-height: 1.7; padding-bottom: 6px; }
+  .masthead-date b { display: block; font-size: 20px; color: var(--ink); }
+  .mast-rule { display: flex; align-items: center; gap: 30px; flex-wrap: wrap; border-bottom: 1.5px solid var(--ink); padding: 10px 0; font-size: 15px; font-weight: 700; }
+  .mast-rule a { color: var(--ink); text-decoration: none; }
+  .mast-rule a:hover, .mast-rule a:focus-visible { color: var(--accent); }
+  .mast-rule .mast-num { margin-left: auto; font-weight: 400; font-size: 13px; color: var(--text-p); font-variant-numeric: tabular-nums; }
+  .title-block h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  @media (max-width: 640px) { .masthead-date { text-align: left; } .mast-rule { gap: 18px; } .mast-rule .mast-num { margin-left: 0; width: 100%; } }
+  /* 头条区：左头条 + 右其余四条分栏（A 式） */
+  .lead-grid { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); margin: 24px 0 8px; }
+  .lead-main { padding-right: 34px; border-right: 1.5px solid var(--ink); min-width: 0; }
+  .lead-side { padding-left: 34px; min-width: 0; }
+  .lead-side h3 { font-size: 15px; font-weight: 800; border-bottom: 3px solid var(--ink); padding-bottom: 8px; margin: 0 0 4px; }
+  .lead-side article { display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 14px; padding: 15px 0; border-bottom: 1px solid var(--border); }
+  .lead-side .side-score { font-size: 32px; font-weight: 900; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .lead-side h4 { font-size: 19px; font-weight: 800; line-height: 1.4; margin: 0; overflow-wrap: break-word; }
+  .lead-side h4 a { color: var(--ink); text-decoration: none; }
+  .lead-side h4 a:hover { color: var(--accent); }
+  .lead-side p { font-size: 13px; color: var(--text-p); line-height: 1.6; margin: 5px 0 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .lead-side .side-meta { font-size: 12px; color: var(--ink-4); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  @media (max-width: 900px) { .lead-grid { grid-template-columns: 1fr; } .lead-main { border-right: none; padding-right: 0; } .lead-side { padding-left: 0; margin-top: 18px; } }
+  /* DailyHot 式分组网格：分类卡 + 排名列表 */
+  .cat-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 18px 0 8px; }
+  .cat-card { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--ink); border-radius: var(--radius-md); padding: 14px 16px 8px; min-width: 0; }
+  .cat-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 9px; margin-bottom: 4px; }
+  .cat-card-head b { font-size: 16px; font-weight: 800; color: var(--ink); }
+  .cat-card-head span { font-size: 12px; color: var(--ink-4); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cat-card ol { list-style: none; margin: 0; padding: 0; }
+  .cat-card li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .cat-card li:last-child { border-bottom: none; }
+  .cat-card .rk { font-size: 14px; font-weight: 800; color: var(--ink-4); font-variant-numeric: tabular-nums; }
+  .cat-card li:nth-child(-n+3) .rk { color: var(--accent); }
+  .cat-card a { font-size: 13.5px; font-weight: 600; line-height: 1.45; color: var(--ink); text-decoration: none; overflow-wrap: break-word; }
+  .cat-card a:hover { color: var(--accent); }
+  .cat-card .cs { font-size: 12px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  @media (max-width: 1180px) { .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .cat-grid { grid-template-columns: 1fr; } }
   .stale-notice { margin-top: 12px; padding: 10px 12px; border: 1px solid var(--border); border-left: 3px solid var(--color-warn); border-radius: var(--radius-md); background: var(--bg-card); font-size: 13px; color: var(--text-p); }
   /* 节标题 */
   .section-title { font-size: 18px; font-weight: 800; color: var(--color-text-primary); margin: var(--spacing-6) 0 var(--spacing-4); padding-bottom: var(--spacing-2); border-bottom: 1px solid var(--line); letter-spacing: var(--letter-spacing-tight); }
   .section-title .section-count { font-size: 13px; font-weight: 400; color: var(--color-text-secondary); margin-left: var(--spacing-2); font-family: var(--font-mono); }
   /* 精选：主卡（浅绿底 + 细绿边，只给当天主卡） */
-  .featured-hero { background: var(--accent-soft); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius-lg); padding: var(--spacing-5); margin-bottom: var(--spacing-4); }
+  .featured-hero { padding: 0; margin: 0; background: transparent; border: none; border-radius: 0; box-shadow: none; }
+  .featured-hero-god::before { display: none; }
   /* 9.5+ 神级信号：顶部一条金绿渐变线 + 金色大号分数 + 徽章；一天最多 1 张金卡 */
   .featured-hero-god { position: relative; overflow: hidden; }
   .featured-hero-god::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--accent), var(--color-signal-gold)); }
   .god-badge { display: inline-block; font-size: 12px; font-weight: 700; color: var(--color-signal-gold-text); background: var(--color-signal-gold-soft); border: 1px solid var(--color-signal-gold); border-radius: 6px; padding: 2px 8px; margin-left: 8px; vertical-align: middle; }
   .featured-hero-god .featured-score { font-size: 40px; line-height: 1; color: var(--color-signal-gold); }
-  .featured-track { margin: 12px 0 0; padding-top: 10px; border-top: 1px dashed var(--border); font-size: 13px; color: var(--text-m); }
+  .featured-track { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 13px; color: var(--text-m); }
   .featured-track a { color: var(--accent); font-weight: 600; text-decoration: none; }
   .featured-track a:hover { text-decoration: underline; }
   .featured-tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
-  .featured-hero h2 { font-size: clamp(22px, 3vw, 26px); font-weight: 800; line-height: 1.35; letter-spacing: var(--letter-spacing-tight); margin-bottom: 10px; }
+  .featured-hero h2 { font-family: "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif; font-size: clamp(34px, 4.6vw, 56px); font-weight: 900; line-height: 1.22; margin: 12px 0 16px; overflow-wrap: break-word; }
   .featured-hero h2 a { color: var(--color-text-primary); text-decoration: none; }
   .featured-hero h2 a:hover { color: var(--accent); }
   .featured-summary { font-size: 15px; color: var(--text-p); line-height: 1.65; margin-bottom: 10px; }
@@ -167,7 +212,13 @@ const catEntries = [...catCounts.entries()]
   .featured-reason b { color: var(--ink-4); font-weight: 700; }
   .featured-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--ink-4); }
   .featured-meta .featured-time { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
-  .featured-meta .featured-score { font-family: var(--font-mono); font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .featured-meta .featured-score { font-family: var(--font-mono); font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .featured-hero .featured-meta .featured-score { font-size: 15px; margin-left: auto; }
+  .lead-score { font-size: clamp(72px, 9vw, 116px); font-weight: 900; line-height: .95; color: var(--accent); letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .lead-score small { font-size: 16px; font-weight: 400; color: var(--text-p); letter-spacing: 0; margin-left: 10px; }
+  .featured-hero-god .lead-score { color: var(--color-signal-gold); }
+  .featured-hero .featured-reason { border-left: 3px solid var(--accent); padding-left: 12px; }
+  .featured-hero .featured-summary { font-size: 16px; }
   .featured-meta a.ext-link { color: var(--accent); text-decoration: none; font-weight: 600; white-space: nowrap; }
   .featured-meta a.ext-link:hover { text-decoration: underline; }
   /* 精选：2 张次卡 */
@@ -201,12 +252,12 @@ const catEntries = [...catCounts.entries()]
   .back-to-top.visible { opacity: 1; transform: translateY(0); }
   .back-to-top:hover { border-color: var(--accent); color: var(--accent); }
   /* 首页搜索：只搜今日已加载条目，不搜全库；与分类筛选叠加生效 */
-  .search-row { display: flex; align-items: center; gap: 10px; margin: var(--spacing-4) 0 0; }
+  .search-row { display: flex; align-items: center; gap: 10px; margin: 14px 0 0; max-width: 460px; margin-left: auto; }
   .search-row input[type="search"] { flex: 1; min-width: 0; height: var(--size-element-lg); padding: 0 var(--spacing-3); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-background-surface); color: var(--color-text-primary); font-size: 13px; }
   .search-row input[type="search"]::placeholder { color: var(--ink-4); }
   .search-count { font-size: 12px; color: var(--ink-4); white-space: nowrap; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
   .search-all-link { font-size: 12px; color: var(--accent); white-space: nowrap; align-self: center; text-decoration: none; }
-  .kbd-hint { font-size: 11px; color: var(--ink-4); margin: 0 0 var(--spacing-4); }
+  .kbd-hint { font-size: 10.5px; color: var(--ink-4); margin: 4px 0 0; text-align: right; }
   .kbd-hint kbd { font-family: var(--font-mono); font-size: 10px; border: 1px solid var(--color-border); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; background: var(--bg-card); }
   .load-more-btn { display: block; width: 100%; margin: var(--spacing-4) 0; padding: 10px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--bg-card); color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; }
   .load-more-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -221,23 +272,15 @@ const catEntries = [...catCounts.entries()]
     body.rail-collapsed .rail-expand { display: block; }
   }
   /* 分类筛选 */
-  .cat-filter { display: flex; gap: var(--spacing-1); margin: var(--spacing-4) 0 var(--spacing-5); padding: 0; background: transparent; border-bottom: 1px solid var(--color-border); overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 48px), transparent 100%); mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 48px), transparent 100%); }
+  .cat-filter { display: flex; gap: var(--spacing-1); margin: 10px 0 var(--spacing-5); padding: 0; background: transparent; border-bottom: 1px solid var(--color-border); overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 48px), transparent 100%); mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 48px), transparent 100%); }
   .cat-filter.at-end { -webkit-mask-image: none; mask-image: none; }
   .cat-filter::-webkit-scrollbar { display: none; }
   .cat-pill { flex-shrink: 0; height: var(--size-element-lg); padding: 0 var(--spacing-3); border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; border-radius: 0; background: transparent; color: var(--color-text-secondary); font-size: 13px; font-weight: 600; cursor: pointer; transition: color 0.15s, border-color 0.15s; white-space: nowrap; }
   .cat-pill.active { background: transparent; color: var(--color-accent); border-bottom-color: var(--color-accent); box-shadow: none; }
   .cat-pill:hover { color: var(--color-text-primary); }
   .rail-terms a.rail-term { color: var(--ink); text-decoration: none; }
+  :global(.rail-terms li) { border-bottom: 1px solid var(--line) !important; }
   .rail-terms a.rail-term:hover { color: var(--accent); }
-/* 三分类入口：横线分行，整行可点（2026-12-27 落地页改版定版） */
-  .cat-entry { margin: 18px 0 4px; border-top: 1px solid var(--line); }
-  .cat-entry a { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 14px 6px; border-bottom: 1px solid var(--line); text-decoration: none; align-items: baseline; }
-  .cat-entry a:hover { background: var(--bg-hover); }
-  .cat-entry a:hover b { color: var(--accent); }
-  .cat-entry a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-  .cat-entry b { font-size: 15px; color: var(--ink); }
-  .cat-entry span { font-size: 13px; color: var(--text-m); line-height: 1.6; }
-  @media (max-width: 640px) { .cat-entry a { grid-template-columns: 1fr; gap: 2px; } }
   :global(.entry-item.hidden) { display: none !important; } /* 动态加载条目无 astro cid，必须全局 */
   @media (max-width: 640px) {
     .page-wrap { padding: 0 0 40px; }
@@ -247,6 +290,7 @@ const catEntries = [...catCounts.entries()]
     .entry-title { font-size: 15px; flex-basis: 100%; }
     .back-to-top { bottom: 20px; right: 20px; width: 40px; height: 40px; }
   }
+
 </style>
 
 <div class="page-wrap">
@@ -254,41 +298,21 @@ const catEntries = [...catCounts.entries()]
     <SiteNav active="home" today={today} />
     <div class="shell-main">
       <div class="title-block">
-        <h1>今日 AI 与科技情报</h1>
-        <p class="subtitle">看清今天的关键变化，找到值得追踪的线索</p>
-        <p class="dateline">{displayDate} · 日报 {v4Date}{updatedHM && ` · 最近成功更新 ${updatedHM}`}</p>
-        {isStale && <p class="stale-notice">今日尚未更新，以下为 {v4Date} 日报。</p>}
-        <p class="stats-line">今日情报 {totalItems} 条（{eventCount} 个事件） · {v4Data?.total_sources || '—'} 个来源 · 高价值信号 {highScoreCount} 个</p>
-      </div>
-
-      {/* 首页搜索：只搜今日已加载条目，不搜全库；与分类筛选叠加生效 */}
-      <div class="search-row">
-        <input type="search" id="homeSearch" placeholder="仅搜今日已加载条目（标题 / 摘要 / 来源）" aria-label="搜索今日情报" autocomplete="off" />
-        <span class="search-count" id="searchCount"></span>
-        <a class="search-all-link" href="/search/">搜全站 →</a>
-      </div>
-      <div class="search-empty" id="searchEmpty">没有匹配的条目，换个词试试。</div>
-      <div class="kbd-hint">快捷键：<kbd>/</kbd> 搜索 · <kbd>j</kbd> / <kbd>k</kbd> 移动条目 · <kbd>回车</kbd> 打开当前条目</div>
-      {/* 分类筛选 */}
-      <nav class="cat-entry" aria-label="分类入口">
-        <a href="/featured/"><b>每日精选</b><span>最新一天按 AI 评分挑出的十条，写清为什么值得看。</span></a>
-        <a href="/discussions/"><b>一手讨论</b><span>精选条目在 Reddit、YouTube、GitHub 的口碑、争议与实测，附来历。</span></a>
-        <a href="/free/"><b>免费资源</b><span>最近 7 天提到免费、限免、免费额度的条目，领之前先看条件。</span></a>
-      </nav>
-
-      {catEntries.length > 0 && (
-        <div class="cat-filter" id="catFilter">
-          <button class="cat-pill active" data-cat="all">全部情报</button>
-          {catEntries.map(([cat, n]) => (
-            <button class="cat-pill" data-cat={cat}>{cat} {n}</button>
-          ))}
+        <div class="masthead">
+          <div class="masthead-name">豆子实验室</div>
+          <div class="masthead-date"><b>{displayDate} {weekday}</b>每日情报，把 AI 讲成人话</div>
         </div>
-      )}
-
+        <div class="mast-rule">
+          <span class="mast-num" style="margin-left:0">今日 {totalItems} 条 · {eventCount} 个事件 · {v4Data?.total_sources || '—'} 个来源 · 高价值信号 {highScoreCount} 个{updatedHM && ` · 更新 ${updatedHM}`}</span>
+        </div>
+        <h1>今日 AI 与科技情报</h1>
+        {isStale && <p class="stale-notice">今日尚未更新，以下为 {v4Date} 日报。</p>}
+      </div>
 
       {topFeatured.length > 0 && (
         <>
-          <h2 class="section-title">今日精选 <span class="section-count">{topFeatured.length} 个事件</span></h2>
+          <div class="lead-grid">
+          <div class="lead-main">
           {(() => {
             const hero = topFeatured[0];
             const hs = displayScore(hero);
@@ -304,6 +328,7 @@ const catEntries = [...catCounts.entries()]
               <article class={isGod ? 'featured-hero featured-hero-god' : 'featured-hero'}>
                 {(hero.topic || hero.content_type_label) && <span class="featured-tag">{hero.topic || hero.content_type_label}</span>}
                 {isGod && <span class="god-badge">神级信号</span>}
+                <div class="lead-score">{hs.toFixed(1)}<small>AI 评分 · 今日头条</small></div>
                 <h2><a href={hAnchor}>{hero.ai_title || hero.title}</a></h2>
                 <p class="featured-summary">{hero.ai_summary}</p>
                 {hero.ai_reason && (<p class="featured-reason"><b>为什么值得关注：</b>{hero.ai_reason}</p>)}
@@ -322,50 +347,66 @@ const catEntries = [...catCounts.entries()]
               </article>
             );
           })()}
-          {topFeatured.length > 1 && (
-            <div class="featured-subgrid">
-              {topFeatured.slice(1, 3).map((item: any, i: number) => {
-                const s = displayScore(item);
-                const sIsAi = typeof (item as any).ai_score === 'number';
-                const anchor = dayAnchor(item);
-                return (
-                  <article class="featured-sub" key={i}>
-                    {(item.topic || item.content_type_label) && <span class="featured-tag">{item.topic || item.content_type_label}</span>}
-                    <h3><a href={anchor}>{item.ai_title || item.title}</a></h3>
-                    <p class="featured-summary">{item.ai_summary}</p>
-                    {item.ai_reason && (<p class="featured-reason"><b>为什么值得关注：</b>{item.ai_reason}</p>)}
+          </div>
+          <aside class="lead-side">
+            <h3>今日精选 · 其余{Math.min(topFeatured.length - 1, 4)}条</h3>
+            {topFeatured.slice(1, 5).map((item: any, i: number) => {
+              const s2 = displayScore(item);
+              return (
+                <article key={i}>
+                  <div class="side-score">{s2.toFixed(1)}</div>
+                  <div>
+                    <h4><a href={dayAnchor(item)}>{item.ai_title || item.title}</a></h4>
+                    {(item.ai_reason || item.ai_summary) && <p>{item.ai_reason || item.ai_summary}</p>}
+                    <div class="side-meta">{item.source}{fmtHM(item.published_at) ? ` · ${fmtHM(item.published_at)}` : ''} · <a href={item.url} target="_blank" rel="noopener">原文</a></div>
                     <DeepRead deepRead={(item as any).deep_read} />
-                    <div class="featured-meta">
-                      <span>{item.source}</span>
-                      {fmtHM(item.published_at) && <span class="featured-time">{fmtHM(item.published_at)}</span>}
-                      {(item.source_count || 0) > 1 && <span>{item.source_count} 家报道</span>}
-                      <button type="button" class="score-btn featured-score" data-score-btn data-score={s} data-ai={sIsAi ? '1' : '0'} aria-label={`评分 ${s.toFixed(1)}，查看评分说明`}>{s.toFixed(1)}</button>
-                      <a class="ext-link" href={item.url} target="_blank" rel="noopener">查看原文 ↗</a>
-                      <button class="fav-btn" type="button" data-fav-id={`${v4Date}:${urlToId.get(item.url) || item.url}`} data-fav-title={item.ai_title || item.title} data-fav-date={v4Date} data-fav-url={anchor} data-fav-score={s} aria-label="收藏">☆</button>
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-          )}
-          {topFeatured.length > 3 && (
-            <ol class="featured-compact">
-              {topFeatured.slice(3, 5).map((item: any, i: number) => {
-                const s = displayScore(item);
-                const sIsAi = typeof (item as any).ai_score === 'number';
-                return (
-                  <li key={i}>
-                    <span class="rank">{i + 4}</span>
-                    <a class="compact-title" href={dayAnchor(item)}>{item.ai_title || item.title}</a>
-                    <span class="compact-meta">{item.source}{fmtHM(item.published_at) ? ` · ${fmtHM(item.published_at)}` : ''} · <button type="button" class="score-btn" data-score-btn data-score={s} data-ai={sIsAi ? '1' : '0'} aria-label={`评分 ${s.toFixed(1)}，查看评分说明`}>{s.toFixed(1)}</button></span>
-                  </li>
-                );
-              })}
-            </ol>
-          )}
-          <a class="more-link" href={`/day/${v4Date}/`}>查看完整日报 →</a>
+                  </div>
+                </article>
+              );
+            })}
+            <p class="featured-track"><a href={`/day/${v4Date}/`}>查看完整日报</a></p>
+          </aside>
+          </div>
         </>
       )}
+
+      {/* DailyHot 式分组网格：按分类纵览，排名列表 */}
+      {catGroups.length > 0 && (
+        <>
+          <h2 class="section-title">分类纵览 <span class="section-count">每类按评分取前 8</span></h2>
+          <div class="cat-grid">
+            {catGroups.map(g => (
+              <section class="cat-card">
+                <div class="cat-card-head"><b>{g.label}</b><span>{g.count} 条</span></div>
+                <ol>
+                  {g.top.map((item: any, i: number) => (
+                    <li><span class="rk">{i + 1}</span><a href={item.url} target="_blank" rel="noopener">{item.ai_title || item.title}</a><span class="cs">{displayScore(item).toFixed(1)}</span></li>
+                  ))}
+                </ol>
+              </section>
+            ))}
+          </div>
+        </>
+      )}
+
+      {/* 首页搜索：只搜今日已加载条目，不搜全库；与分类筛选叠加生效 */}
+      <div class="search-row">
+        <input type="search" id="homeSearch" placeholder="仅搜今日已加载条目（标题 / 摘要 / 来源）" aria-label="搜索今日情报" autocomplete="off" />
+        <span class="search-count" id="searchCount"></span>
+        <a class="search-all-link" href="/search/">搜全站</a>
+      </div>
+      <div class="search-empty" id="searchEmpty">没有匹配的条目，换个词试试。</div>
+      <div class="kbd-hint">快捷键：<kbd>/</kbd> 搜索 · <kbd>j</kbd> / <kbd>k</kbd> 移动条目 · <kbd>回车</kbd> 打开当前条目</div>
+      {/* 分类筛选 */}
+      {catEntries.length > 0 && (
+        <div class="cat-filter" id="catFilter">
+          <button class="cat-pill active" data-cat="all">全部情报</button>
+          {catEntries.map(([cat, n]) => (
+            <button class="cat-pill" data-cat={cat}>{CAT_LABEL[cat] || cat} {n}</button>
+          ))}
+        </div>
+      )}
+
 
       <h2 class="section-title" id="moreTitle">更多情报 <span class="section-count" id="moreCount"></span></h2>
       <div class="timeline-wrap">
@@ -409,10 +450,10 @@ const catEntries = [...catCounts.entries()]
     </div>
 
     <aside class="shell-right">
-      <button class="rail-toggle" id="railCollapse" aria-label="收起右侧栏">收起右侧栏 →</button>
+      <button class="rail-toggle" id="railCollapse" aria-label="收起右侧栏">收起右侧栏</button>
       {hotTerms.length > 0 && (
         <section class="rail-card">
-          <div class="rail-title">值得追踪 <a href="/new-terms/" class="rail-more">全部 →</a></div>
+          <div class="rail-title">值得追踪 <a href="/new-terms/" class="rail-more">全部</a></div>
           <ul class="rail-terms">
             {hotTerms.map((t: any) => (
               <li><a class="rail-term" href={`/search/?q=${encodeURIComponent(t.term)}`}>{t.term}</a><span class="rail-count">今日 {t.today_count || 0} 篇 · 最高 {Number(t.max_score || 0).toFixed(1)}</span></li>
@@ -424,10 +465,10 @@ const catEntries = [...catCounts.entries()]
         <div class="rail-title">往期回看</div>
         <ul class="rail-terms">
           {recentDates.slice(1, 4).map((dstr: string) => (
-            <li><a class="rail-term" href={`/day/${dstr}/`}>{dstr}</a><span class="rail-count">日报 →</span></li>
+            <li><a class="rail-term" href={`/day/${dstr}/`}>{dstr}</a><span class="rail-count">日报</span></li>
           ))}
         </ul>
-        <div style="margin-top: 10px;"><a href="/archive" class="rail-more">历史归档 →</a></div>
+        <div style="margin-top: 10px;"><a href="/archive" class="rail-more">历史归档</a></div>
       </section>
     </aside>
 
