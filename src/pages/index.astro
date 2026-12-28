@@ -252,31 +252,12 @@ const featuredUrls = new Set(topFeatured.map(it => it.url));
       {v4Data?.by_category && (
         <div class="cat-filter" id="catFilter">
           <button class="cat-pill active" data-cat="all">全部情报</button>
-          {Object.keys(v4Data.by_category).map((cat) => (
-            <button class="cat-pill" data-cat={cat}>{cat}</button>
+          {Object.entries(v4Data.by_category).filter(([, arr]) => (arr as any[]).length > 0).map(([cat, arr]) => (
+            <button class="cat-pill" data-cat={cat}>{cat} {(arr as any[]).length}</button>
           ))}
         </div>
       )}
 
-      <script>
-        const catFilter = document.getElementById('catFilter');
-        if (catFilter) {
-          catFilter.addEventListener('click', (e: Event) => {
-            const btn = (e.target as HTMLElement).closest('.cat-pill') as HTMLElement | null;
-            if (!btn) return;
-            const cat = btn.dataset.cat || 'all';
-            catFilter.querySelectorAll('.cat-pill').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            document.querySelectorAll('.entry-item').forEach(el => {
-              if (cat === 'all') {
-                el.classList.remove('hidden');
-              } else {
-                el.classList.toggle('hidden', (el as HTMLElement).dataset.category !== cat);
-              }
-            });
-          });
-        }
-      </script>
 
       {topFeatured.length > 0 && (
         <>
@@ -359,7 +340,7 @@ const featuredUrls = new Set(topFeatured.map(it => it.url));
         </>
       )}
 
-      <h2 class="section-title">更多情报</h2>
+      <h2 class="section-title" id="moreTitle">更多情报 <span class="section-count" id="moreCount"></span></h2>
       <div class="timeline-wrap">
         {sortedDates.map(dateStr => {
           const dayItems = groupedByDate.get(dateStr) || [];
@@ -455,7 +436,16 @@ const featuredUrls = new Set(topFeatured.map(it => it.url));
   }
   searchInput?.addEventListener('input', applyHomeFilters);
   document.querySelectorAll('#catFilter .cat-pill').forEach(btn => {
-    btn.addEventListener('click', () => { activeCat = (btn as HTMLElement).dataset.cat || 'all'; applyHomeFilters(); });
+    btn.addEventListener('click', async () => {
+      activeCat = (btn as HTMLElement).dataset.cat || 'all';
+      document.querySelectorAll('#catFilter .cat-pill').forEach(b => b.classList.toggle('active', b === btn));
+      if (activeCat !== 'all') await loadAllMore();
+      applyHomeFilters();
+      const shown = entryItems.filter(el => !el.classList.contains('hidden')).length;
+      const mc = document.getElementById('moreCount');
+      if (mc) mc.textContent = activeCat === 'all' ? '' : `${activeCat} · ${shown} 条`;
+      document.getElementById('moreTitle')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   });
   // 分类标签行右侧渐隐：滑到头就取消渐隐；一行放得下时也不渐隐
   const catFilter = document.getElementById('catFilter');
@@ -486,6 +476,27 @@ const featuredUrls = new Set(topFeatured.map(it => it.url));
     const timeStr = fmtHMClient(it.tm);
     const srcHtml = it.sc > 1 ? `<span>${it.sc} 家报道</span>` : '';
     return `<article class="entry entry-item" id="entry-${it.id}" data-category="${escHtml(it.c || '其他')}"><a href="${escHtml(it.u || '#')}" target="_blank" rel="noopener" class="entry-title">${escHtml(it.t)}</a><div class="entry-meta">${timeStr ? `<span class="entry-time">${timeStr}</span>` : ''}${it.p ? `<span class="entry-source">${escHtml(it.p)}</span>` : ''}${srcHtml}<button class="fav-btn" type="button" data-fav-id="${dateStr}:${it.id}" data-fav-title="${escHtml(it.t)}" data-fav-date="${dateStr}" data-fav-url="/day/${dateStr}/#entry-${it.id}" data-fav-score="${it.s || 0}" aria-label="收藏">☆</button></div></article>`;
+  }
+  async function loadAllMore() {
+    try {
+      if (!moreItems) {
+        const r = await fetch('/more-today.json');
+        const j = await r.json();
+        moreItems = j.items || [];
+      }
+      const batch = (moreItems || []).slice(moreShown);
+      if (!batch.length) return;
+      const timeline = document.querySelector('.timeline-wrap section');
+      const dateStr = document.querySelector('.day-date')?.textContent?.trim() || '';
+      const frag = document.createElement('div');
+      frag.innerHTML = batch.map(it => moreEntryHtml(it, dateStr)).join('');
+      const moreLink = document.querySelector('.timeline-wrap .more-link');
+      while (frag.firstChild) timeline?.insertBefore(frag.firstChild, moreLink || null);
+      moreShown += batch.length;
+      entryItems = Array.from(document.querySelectorAll('.entry-item')) as HTMLElement[];
+      (window as any).__dailyFavRefresh?.();
+      if (loadMoreBtn) loadMoreBtn.style.display = 'none';
+    } catch {}
   }
   loadMoreBtn?.addEventListener('click', async () => {
     if (!loadMoreBtn) return;
