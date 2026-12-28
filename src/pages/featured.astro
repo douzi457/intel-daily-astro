@@ -1,0 +1,71 @@
+---
+// 每日精选 — 最新一天 ai_summary 非空条目，ai_score 降序、topic 去重取前 10。
+// 数据源与首页同一份：src/data/rewrite/zh/*.json，构建时生成。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SiteNav from '../components/SiteNav.astro';
+import { getAllDates, getDayData } from '../utils/data.ts';
+
+const dates = getAllDates('zh');
+const latest = dates[0] || '';
+const day = latest ? getDayData(latest, 'zh') : { date: '', items: [] };
+
+const seenTopics = new Set<string>();
+const featured = day.items
+  .filter((it: any) => it.ai_summary && String(it.ai_summary).trim())
+  .sort((a: any, b: any) => (b.ai_score || 0) - (a.ai_score || 0))
+  .filter((it: any) => {
+    const topic = String(it.topic || '').trim();
+    if (!topic) return true;
+    if (seenTopics.has(topic)) return false;
+    seenTopics.add(topic);
+    return true;
+  })
+  .slice(0, 10);
+---
+
+<BaseLayout title="每日精选 · 豆子实验室" description="豆子实验室每日精选：最新一天按 AI 评分挑出的十条，写清为什么值得看。">
+<style>
+  .cat-page h1 { font-size: 1.3em; font-weight: 800; color: var(--text-h); }
+  .cat-page .sub { font-size: 0.82em; color: var(--text-m); margin-top: 6px; line-height: 1.7; }
+  .cat-rows { margin-top: 20px; border-top: 1px solid var(--line); }
+  .cat-row { display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .cat-rank { font-family: var(--font-mono); font-weight: 800; color: var(--accent); font-size: 15px; padding-top: 2px; }
+  .cat-row h2 { font-size: 16px; line-height: 1.5; margin: 0; }
+  .cat-row h2 a { color: var(--ink); text-decoration: none; overflow-wrap: break-word; }
+  .cat-row h2 a:hover { color: var(--accent); }
+  .cat-why { font-size: 14px; color: var(--text-m); line-height: 1.7; margin: 6px 0 0; }
+  .cat-meta { font-size: 12px; color: var(--ink-4); font-family: var(--font-mono); margin-top: 8px; }
+  .cat-empty { padding: 28px 0; color: var(--text-m); font-size: 14px; line-height: 1.8; }
+  @media (max-width: 640px) { .cat-row { grid-template-columns: 32px 1fr; gap: 10px; } }
+</style>
+
+<div class="page">
+  <div class="shell shell--flush">
+    <SiteNav active="featured" today={latest} />
+    <Header mode="archive" />
+    <div class="shell-main cat-page">
+      <h1>每日精选</h1>
+      <p class="sub">最新一天（{latest}）八百多条里按 AI 评分挑出的十条，同主题只留最高分的一条。点标题看原文。</p>
+      {featured.length > 0 ? (
+        <div class="cat-rows">
+          {featured.map((it: any, i: number) => (
+            <article class="cat-row">
+              <span class="cat-rank">{i + 1}</span>
+              <div>
+                <h2><a href={it.url} target="_blank" rel="noopener">{it.ai_title || it.title}</a></h2>
+                <p class="cat-why">{it.ai_reason || it.ai_summary}</p>
+                <div class="cat-meta">{latest}{(it.ai_score || 0) > 0 ? ` · AI 评分 ${Number(it.ai_score).toFixed(1)}` : ''}{it.topic ? ` · ${it.topic}` : ''}</div>
+              </div>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <p class="cat-empty">今天的精选还没生成，早晚两班更新后这里就有。</p>
+      )}
+    </div>
+  </div>
+  <Footer />
+</div>
+</BaseLayout>

@@ -1,0 +1,74 @@
+---
+// 免费资源 — 最近 7 天标题或摘要含免费/限免等关键词的条目，ai_score 降序、按 url 去重。
+// 注意：resources.astro 是网盘资源福利页，本页是情报流里的免费资源汇总，两回事。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SiteNav from '../components/SiteNav.astro';
+import { getAllDates, getDayData } from '../utils/data.ts';
+
+const dates = getAllDates('zh');
+const recent = dates.slice(0, 7);
+const KEYWORDS = ['免费', '限免', '免费额度', '免费试用'];
+
+type Row = { date: string; item: any };
+const seenUrls = new Set<string>();
+const rows: Row[] = [];
+for (const date of recent) {
+  const day = getDayData(date, 'zh');
+  for (const it of day.items as any[]) {
+    const hay = `${it.title || ''} ${it.ai_title || ''} ${it.ai_summary || ''}`;
+    if (!KEYWORDS.some((k) => hay.includes(k))) continue;
+    const url = String(it.url || '').trim();
+    if (url) {
+      if (seenUrls.has(url)) continue;
+      seenUrls.add(url);
+    }
+    rows.push({ date, item: it });
+  }
+}
+rows.sort((a, b) => (b.item.ai_score || 0) - (a.item.ai_score || 0) || b.date.localeCompare(a.date));
+const shown = rows.slice(0, 50);
+---
+
+<BaseLayout title="免费资源 · 豆子实验室" description="豆子实验室免费资源：最近 7 天情报里提到的免费、限免与免费额度，先核再报。">
+<style>
+  .cat-page h1 { font-size: 1.3em; font-weight: 800; color: var(--text-h); }
+  .cat-page .sub { font-size: 0.82em; color: var(--text-m); margin-top: 6px; line-height: 1.7; }
+  .cat-rows { margin-top: 20px; border-top: 1px solid var(--line); }
+  .cat-row { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .cat-row h2 { font-size: 16px; line-height: 1.5; margin: 0; }
+  .cat-row h2 a { color: var(--ink); text-decoration: none; overflow-wrap: break-word; }
+  .cat-row h2 a:hover { color: var(--accent); }
+  .cat-why { font-size: 14px; color: var(--text-m); line-height: 1.7; margin: 6px 0 0; }
+  .cat-meta { font-size: 12px; color: var(--ink-4); font-family: var(--font-mono); margin-top: 8px; }
+  .cat-empty { padding: 28px 0; color: var(--text-m); font-size: 14px; line-height: 1.8; }
+</style>
+
+<div class="page">
+  <div class="shell shell--flush">
+    <SiteNav active="free" today={dates[0]} />
+    <Header mode="archive" />
+    <div class="shell-main cat-page">
+      <h1>免费资源</h1>
+      <p class="sub">最近 7 天情报里提到免费、限免、免费额度的条目，按 AI 评分排。免费条件以原文和官网为准，领之前先看清要不要绑卡。</p>
+      {shown.length > 0 ? (
+        <div class="cat-rows">
+          {shown.map((r) => (
+            <article class="cat-row">
+              <h2><a href={r.item.url} target="_blank" rel="noopener">{r.item.ai_title || r.item.title}</a></h2>
+              {(r.item.ai_summary || r.item.ai_reason) && (
+                <p class="cat-why">{r.item.ai_summary || r.item.ai_reason}</p>
+              )}
+              <div class="cat-meta">{r.date}{(r.item.ai_score || 0) > 0 ? ` · AI 评分 ${Number(r.item.ai_score).toFixed(1)}` : ''}</div>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <p class="cat-empty">最近 7 天没有新的免费资源条目，下一班更新后再看。</p>
+      )}
+    </div>
+  </div>
+  <Footer />
+</div>
+</BaseLayout>

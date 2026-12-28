@@ -1,0 +1,84 @@
+---
+// 一手讨论 — 最近 7 天 deep_read 有口碑/争议/实测归纳的条目汇总。
+// 数据来自 scripts/deep_read.py（早晚两班真跑），构建时从 rewrite/zh 读。
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SiteNav from '../components/SiteNav.astro';
+import { getAllDates, getDayData } from '../utils/data.ts';
+
+const dates = getAllDates('zh');
+const recent = dates.slice(0, 7);
+
+type Row = { date: string; item: any; lines: [string, string][]; sources: any[] };
+const rows: Row[] = [];
+for (const date of recent) {
+  const day = getDayData(date, 'zh');
+  for (const it of day.items as any[]) {
+    const dr = it.deep_read;
+    if (!dr) continue;
+    const lines = ([
+      ['口碑', dr.praise],
+      ['争议', dr.dispute],
+      ['实测', dr.hands_on],
+    ] as [string, any][]).filter(([, v]) => v && String(v).trim())
+      .map(([k, v]) => [k, String(v).trim()] as [string, string]);
+    if (lines.length === 0) continue;
+    rows.push({ date, item: it, lines, sources: Array.isArray(dr.sources) ? dr.sources : [] });
+  }
+}
+rows.sort((a, b) => b.date.localeCompare(a.date) || (b.item.ai_score || 0) - (a.item.ai_score || 0));
+---
+
+<BaseLayout title="一手讨论 · 豆子实验室" description="豆子实验室一手讨论：精选条目在 Reddit、YouTube、GitHub 的真实口碑、争议与实测，附来历链接。">
+<style>
+  .cat-page h1 { font-size: 1.3em; font-weight: 800; color: var(--text-h); }
+  .cat-page .sub { font-size: 0.82em; color: var(--text-m); margin-top: 6px; line-height: 1.7; }
+  .cat-rows { margin-top: 20px; border-top: 1px solid var(--line); }
+  .cat-row { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .cat-row h2 { font-size: 16px; line-height: 1.5; margin: 0; }
+  .cat-row h2 a { color: var(--ink); text-decoration: none; overflow-wrap: break-word; }
+  .cat-row h2 a:hover { color: var(--accent); }
+  .cat-line { font-size: 14px; color: var(--text-p); line-height: 1.7; margin: 8px 0 0; }
+  .cat-line b { color: var(--ink-4); font-weight: 700; }
+  .cat-src { font-size: 12px; color: var(--text-m); line-height: 1.8; margin: 10px 0 0; overflow-wrap: break-word; }
+  .cat-src a { color: var(--accent); text-decoration: none; }
+  .cat-src a:hover { text-decoration: underline; }
+  .cat-meta { font-size: 12px; color: var(--ink-4); font-family: var(--font-mono); margin-top: 8px; }
+  .cat-empty { padding: 28px 0; color: var(--text-m); font-size: 14px; line-height: 1.8; }
+</style>
+
+<div class="page">
+  <div class="shell shell--flush">
+    <SiteNav active="discussions" today={dates[0]} />
+    <Header mode="archive" />
+    <div class="shell-main cat-page">
+      <h1>一手讨论</h1>
+      <p class="sub">最近 7 天精选条目在 Reddit、YouTube、GitHub 上的一手讨论，口碑、争议、实测分开写，来历链接附在每条下面。</p>
+      {rows.length > 0 ? (
+        <div class="cat-rows">
+          {rows.map((r) => (
+            <article class="cat-row">
+              <h2><a href={r.item.url} target="_blank" rel="noopener">{r.item.ai_title || r.item.title}</a></h2>
+              {r.lines.map(([label, text]) => (
+                <p class="cat-line"><b>{label}：</b>{text}</p>
+              ))}
+              {r.sources.length > 0 && (
+                <p class="cat-src">
+                  来历：{r.sources.map((s: any, i: number) => (
+                    <>{i > 0 && ' · '}<a href={s.url} target="_blank" rel="noopener">{s.platform}{s.title ? `《${s.title}》` : ''}{s.heat ? `（${s.heat}）` : ''}</a></>
+                  ))}
+                </p>
+              )}
+              <div class="cat-meta">{r.date}</div>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <p class="cat-empty">最近 7 天还没有一手讨论归纳。一手讨论在早晚两班更新时生成，下一班跑完这里就有。</p>
+      )}
+    </div>
+  </div>
+  <Footer />
+</div>
+</BaseLayout>

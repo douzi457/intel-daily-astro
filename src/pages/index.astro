@@ -229,6 +229,15 @@ const catEntries = [...catCounts.entries()]
   .cat-pill:hover { color: var(--color-text-primary); }
   .rail-terms a.rail-term { color: var(--ink); text-decoration: none; }
   .rail-terms a.rail-term:hover { color: var(--accent); }
+/* 三分类入口：横线分行，整行可点（2026-12-27 落地页改版定版） */
+  .cat-entry { margin: 18px 0 4px; border-top: 1px solid var(--line); }
+  .cat-entry a { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 14px 6px; border-bottom: 1px solid var(--line); text-decoration: none; align-items: baseline; }
+  .cat-entry a:hover { background: var(--bg-hover); }
+  .cat-entry a:hover b { color: var(--accent); }
+  .cat-entry a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .cat-entry b { font-size: 15px; color: var(--ink); }
+  .cat-entry span { font-size: 13px; color: var(--text-m); line-height: 1.6; }
+  @media (max-width: 640px) { .cat-entry a { grid-template-columns: 1fr; gap: 2px; } }
   :global(.entry-item.hidden) { display: none !important; } /* 动态加载条目无 astro cid，必须全局 */
   @media (max-width: 640px) {
     .page-wrap { padding: 0 0 40px; }
@@ -261,6 +270,12 @@ const catEntries = [...catCounts.entries()]
       <div class="search-empty" id="searchEmpty">没有匹配的条目，换个词试试。</div>
       <div class="kbd-hint">快捷键：<kbd>/</kbd> 搜索 · <kbd>j</kbd> / <kbd>k</kbd> 移动条目 · <kbd>回车</kbd> 打开当前条目</div>
       {/* 分类筛选 */}
+      <nav class="cat-entry" aria-label="分类入口">
+        <a href="/featured/"><b>每日精选</b><span>最新一天按 AI 评分挑出的十条，写清为什么值得看。</span></a>
+        <a href="/discussions/"><b>一手讨论</b><span>精选条目在 Reddit、YouTube、GitHub 的口碑、争议与实测，附来历。</span></a>
+        <a href="/free/"><b>免费资源</b><span>最近 7 天提到免费、限免、免费额度的条目，领之前先看条件。</span></a>
+      </nav>
+
       {catEntries.length > 0 && (
         <div class="cat-filter" id="catFilter">
           <button class="cat-pill active" data-cat="all">全部情报</button>

@@ -6,7 +6,7 @@
 // 用法：<SiteNav active="home" today={today} />，放在 <div class="shell"> 内最前面。
 import BeanLogo from './BeanLogo.astro';
 interface Props {
-  active?: 'home' | 'day' | 'hot' | 'officer' | 'new-terms' | 'archive' | 'stats' | 'weekly' | 'none';
+  active?: 'home' | 'day' | 'hot' | 'officer' | 'new-terms' | 'archive' | 'stats' | 'weekly' | 'featured' | 'discussions' | 'free' | 'none';
   today?: string;
   lang?: 'zh' | 'en';
 }
@@ -16,14 +16,14 @@ const isToday = active === 'home' || active === 'day';
 const t = lang === 'en' ? {
   brand: 'Douzi Labs', tagline: 'Daily Intel · AI explained simply',
   nav: 'Navigate', more: 'More',
-  today: 'Today', weekly: 'Weekly', archive: 'Archive',
+  today: 'Today', featured: 'Featured', discussions: 'Discussions', free: 'Free', weekly: 'Weekly', archive: 'Archive',
   hot: 'Hot', officer: 'Officer', newTerms: 'New Terms',
   stats: 'Stats', search: 'Search', saved: 'Saved', rss: 'RSS', subscribe: 'Subscribe',
   top: 'Douzi Labs · Daily Intel',
 } : {
   brand: '豆子实验室', tagline: '每日情报 · 把 AI 讲成人话',
   nav: '导航', more: '更多',
-  today: '今日', weekly: '周报', archive: '归档',
+  today: '今日', featured: '精选', discussions: '一手讨论', free: '免费资源', weekly: '周报', archive: '归档',
   hot: '热点榜', officer: '情报官', newTerms: '新词榜',
   stats: '统计', search: '搜索', saved: '收藏', rss: 'RSS', subscribe: '订阅',
   top: '豆子实验室 · 每日情报',
@@ -39,6 +39,9 @@ const langLabel = lang === 'en' ? '中文' : 'English';
   </a>
   <nav class="topnav-main" aria-label={t.nav}>
     <a class={isToday ? 'active' : ''} href="/">{t.today}</a>
+    <a class={isActive('featured')} href="/featured/">{t.featured}</a>
+    <a class={isActive('discussions')} href="/discussions/">{t.discussions}</a>
+    <a class={isActive('free')} href="/free/">{t.free}</a>
     <a class={isActive('weekly')} href="/weekly/">{t.weekly}</a>
     <a class={isActive('archive')} href="/archive">{t.archive}</a>
   </nav>
@@ -68,6 +71,9 @@ const langLabel = lang === 'en' ? '中文' : 'English';
   <div class="drawer-head"><b>{t.brand}</b><label for="drawerToggle" class="drawer-close" aria-label="关闭菜单">✕</label></div>
   <nav class="drawer-group"><h4>{t.nav}</h4>
     <a class={isToday ? 'active' : ''} href="/">{t.today}</a>
+    <a class={isActive('featured')} href="/featured/">{t.featured}</a>
+    <a class={isActive('discussions')} href="/discussions/">{t.discussions}</a>
+    <a class={isActive('free')} href="/free/">{t.free}</a>
     <a href={`/day/${today}/`}>{lang === 'en' ? 'Today' : '今日全部'}</a>
     <a class={isActive('weekly')} href="/weekly/">{t.weekly}</a>
     <a class={isActive('archive')} href="/archive">{t.archive}</a>
