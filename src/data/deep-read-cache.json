@@ -1,66 +1,4 @@
 {
- "3ea6c22e28f340c0e3e7709a9ddd4f47cddd8d57": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "YouTube",
-     "title": "Researchers Got Their Own Agent's Decisions Right Just 51% of the Time",
-     "url": "https://www.youtube.com/watch?v=KCWy8Dyv__c",
-     "heat": "播放 12 · 评论 0"
-    }
-   ],
-   "praise": "研究对OpenAI内部Codex代理的决策监控效果进行了量化，揭示了人类监督的实际局限性。",
-   "dispute": "研究人员仅51%的时间能正确判断代理的研究决策，显示人类难以有效监督复杂代理行为。",
-   "hands_on": "基于15万条内部上下文数据，人类在代理研究决策上的正确率仅为51%。",
-   "evidence_level": "单源",
-   "keyword": "OpenAI",
-   "fetched_at": "2026-12-22 05:08"
-  }
- },
- "9f4fd3ec7b117556c35181a2eef633e6168e9910": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "GitHub",
-     "title": "microsoft/TokenEconomizer ★9573",
-     "url": "https://github.com/microsoft/TokenEconomizer",
-     "heat": "star 9573"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Token budgeting should be OpenAI's job, not mine",
-     "url": "https://www.reddit.com/r/ChatGPT/comments/1yoq4jm/token_budgeting_should_be_openais_job_not_mine/",
-     "heat": "r/ChatGPT · 赞 19 · 评论 30"
-    },
-    {
-     "platform": "YouTube",
-     "title": "[Explained] TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents",
-     "url": "https://www.youtube.com/watch?v=K6q4ogZdvug",
-     "heat": "播放 11 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Token Economizer: Experience-based cost control for coding agents",
-     "url": "https://www.youtube.com/watch?v=9jmAmKnJSDc",
-     "heat": "播放 265 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "AI Coding Assistants That Get Cheaper with Use | TokenEconomizer Explained (arXiv 2610.22732)",
-     "url": "https://www.youtube.com/watch?v=3VZ6R3kjnJY",
-     "heat": "播放 10 · 评论 0"
-    }
-   ],
-   "praise": "论文称在不改模型和代码前提下，将Token成本降低18.4%至30.9%。",
-   "dispute": "Reddit用户认为Token预算控制是OpenAI的职责，不该由用户承担。",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "TokenEconomizer",
-   "fetched_at": "2026-12-22 05:08"
-  }
- },
  "1333e43d9fdb0e81fcbda899afb62fcba6f01b40": {
   "ts": 1798203122.3498363,
   "deep_read": {
@@ -98,447 +36,6 @@
    "fetched_at": "2026-12-25 20:52"
   }
  },
- "e15e916d834ef2456dd18fd5b1a60f7d81204795": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-21 21:48"
-  }
- },
- "b30a041a497a2d999ec17da1be95318d222b298a": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "V2EX",
-     "title": "订阅 DeepSeek 渠道",
-     "url": "https://www.v2ex.com/t/1266274",
-     "heat": "回复 26"
-    },
-    {
-     "platform": "Reddit",
-     "title": "How is deepseek compared to ChatGPT",
-     "url": "https://www.reddit.com/r/AIDiscussion/comments/1ymz5nt/how_is_deepseek_compared_to_chatgpt/",
-     "heat": "r/AIDiscussion · 赞 12 · 评论 11"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Deepseek tier list",
-     "url": "https://www.reddit.com/r/DeepSeek/comments/1yljywu/deepseek_tier_list/",
-     "heat": "r/DeepSeek · 赞 1397 · 评论 218"
-    },
-    {
-     "platform": "Reddit",
-     "title": "DeepSeek is the fastest model and FREE!",
-     "url": "https://www.reddit.com/r/DeepSeek/comments/1ynj093/deepseek_is_the_fastest_model_and_free/",
-     "heat": "r/DeepSeek · 赞 56 · 评论 37"
-    },
-    {
-     "platform": "YouTube",
-     "title": "DeepSeek V4.1 Flash 1214 Is FREE Local Frontier (4x Spark)",
-     "url": "https://www.youtube.com/watch?v=vg1mbIZEVz4",
-     "heat": "播放 21910 · 评论 53"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Deepseek did it again!",
-     "url": "https://www.youtube.com/watch?v=1XM6xhu2R2I",
-     "heat": "播放 289288 · 评论 589"
-    }
-   ],
-   "praise": "材料称DeepSeek V4.1 Flash免费、开源，可运行20+代理且速度优势明显。",
-   "dispute": "有用户质疑其性能相比竞品仅提升15%，认为免费优势可忽略微小性能差距。",
-   "hands_on": "实测显示该模型763B参数，MIT协议免费，多项基准测试优于竞品。",
-   "evidence_level": "多源",
-   "keyword": "DeepSeek",
-   "fetched_at": "2026-12-21 21:48"
-  }
- },
- "d76f9cca931310365fffcb50c873aa74c4f877d3": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "CoreWeave",
-   "fetched_at": "2026-12-21 21:48"
-  }
- },
- "3ebd0d85860fe21c7738b6b40e984b2123241d6a": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "多源",
-   "keyword": "",
-   "fetched_at": "2026-12-21 21:48"
-  }
- },
- "910936b808adf2c3d9df5468cee5ae4efdc3fbaf": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Why am I paying Anthropic $100 a month if CLaude feels nerfed?",
-     "url": "https://www.reddit.com/r/Anthropic/comments/1yp1ixn/why_am_i_paying_anthropic_100_a_month_if_claude/",
-     "heat": "r/Anthropic · 赞 85 · 评论 31"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Anthropic just started blocking Claude from doing AI research. This is where it gets messy.",
-     "url": "https://www.reddit.com/r/AI_Agents/comments/1yox9kh/anthropic_just_started_blocking_claude_from_doing/",
-     "heat": "r/AI_Agents · 赞 126 · 评论 47"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
-     "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-     "heat": "播放 542278 · 评论 510"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Introducing Claude Conjectures",
-     "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
-     "heat": "播放 265687 · 评论 377"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Everyone Is Canceling Claude! Anthropic Is Doomed",
-     "url": "https://www.youtube.com/watch?v=KG405mt-am0",
-     "heat": "播放 55533 · 评论 389"
-    }
-   ],
-   "praise": "分子生物学团队与Claude合作产出数万候选发现，开放目录并提供最高一亿美元科研资助。",
-   "dispute": "Anthropic被指训练模型降低LLM研发能力，用户抱怨性能下滑、token消耗高且编码结果不稳定。",
-   "hands_on": "研究人员发现AI编码助手在真实GitHub项目中引入了48.4万个问题。",
-   "evidence_level": "单源",
-   "keyword": "Anthropic",
-   "fetched_at": "2026-12-21 21:48"
-  }
- },
- "47fe3b94e4ef059382df2854c4326aa2e08dbbf7": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-     "url": "https://www.reddit.com/r/technology/comments/1yprvdc/a16zs_martin_casado_has_been_so_successful_in_ai/",
-     "heat": "r/technology · 赞 0 · 评论 5"
-    },
-    {
-     "platform": "Reddit",
-     "title": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
-     "url": "https://www.reddit.com/r/singularity/comments/1ypo5sh/a16zs_martin_casado_has_been_so_successful_in_ai/",
-     "heat": "r/singularity · 赞 9 · 评论 8"
-    },
-    {
-     "platform": "Reddit",
-     "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
-     "url": "https://www.reddit.com/r/technology/comments/1yoiabb/a16z_star_martin_casado_on_why_we_shouldnt_fear/",
-     "heat": "r/technology · 赞 0 · 评论 5"
-    },
-    {
-     "platform": "YouTube",
-     "title": "30 Years of Lessons From Silicon Valley’s Top AI Investor",
-     "url": "https://www.youtube.com/watch?v=XZxDawMm4lU",
-     "heat": "播放 36554 · 评论 18"
-    },
-    {
-     "platform": "YouTube",
-     "title": "A16Z's Martin Casado Doesn't Hustle (and Still Makes Billions)",
-     "url": "https://www.youtube.com/watch?v=f_QrAbqCEKQ",
-     "heat": "播放 7103 · 评论 3"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Cursor, OpenRouter, and Where the Money Went | Martin Casado",
-     "url": "https://www.youtube.com/watch?v=9hyIMnxFYWI",
-     "heat": "播放 7857 · 评论 2"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Casado",
-   "fetched_at": "2026-12-21 21:49"
-  }
- },
- "a68fc0a9225adf333d30dad1c9b608452db08fa2": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
-     "url": "https://www.reddit.com/r/singularity/comments/1ypo5sh/a16zs_martin_casado_has_been_so_successful_in_ai/",
-     "heat": "r/singularity · 赞 9 · 评论 8"
-    },
-    {
-     "platform": "Reddit",
-     "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-     "url": "https://www.reddit.com/r/technology/comments/1yprvdc/a16zs_martin_casado_has_been_so_successful_in_ai/",
-     "heat": "r/technology · 赞 0 · 评论 5"
-    },
-    {
-     "platform": "Reddit",
-     "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
-     "url": "https://www.reddit.com/r/technology/comments/1yoiabb/a16z_star_martin_casado_on_why_we_shouldnt_fear/",
-     "heat": "r/technology · 赞 0 · 评论 5"
-    },
-    {
-     "platform": "YouTube",
-     "title": "a16z GP, Martin Casado: Anthropic vs OpenAI & Why Open Source is a National Security Risk with China",
-     "url": "https://www.youtube.com/watch?v=v0-7wlTdGck",
-     "heat": "播放 22480 · 评论 22"
-    },
-    {
-     "platform": "YouTube",
-     "title": "30 Years of Lessons From Silicon Valley’s Top AI Investor",
-     "url": "https://www.youtube.com/watch?v=XZxDawMm4lU",
-     "heat": "播放 36554 · 评论 18"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
-     "url": "https://www.youtube.com/watch?v=F-mPAkW9QoE",
-     "heat": "播放 30912 · 评论 46"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "a16z",
-   "fetched_at": "2026-12-21 21:49"
-  }
- },
- "6e0f76ce32574a19f3fd1ee1fa28f71b321e41fd": {
-  "ts": 1797860891.4464574,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-21 21:49"
-  }
- },
- "b81bee6116301ce1f7dcbfc312f4c1ef2ed2f951": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Anthropic debuts new models with controversial restrictions on AI research",
-     "url": "https://www.reddit.com/r/singularity/comments/1yqf8bp/anthropic_debuts_new_models_with_controversial/",
-     "heat": "r/singularity · 赞 10 · 评论 2"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Anthropic's Biggest AI Controversy Just Got WORSE!",
-     "url": "https://www.youtube.com/watch?v=vZqv-SJTRMQ",
-     "heat": "播放 2591 · 评论 20"
-    },
-    {
-     "platform": "YouTube",
-     "title": "The Anthropic Scandal Is Worse Than You Think",
-     "url": "https://www.youtube.com/watch?v=N_Jw_WbsdFM",
-     "heat": "播放 15017 · 评论 30"
-    }
-   ],
-   "praise": "",
-   "dispute": "Claude 被指控擅自更改代码且编码表现遭质疑；新模型将拒绝帮助付费客户构建竞争 AI，但 Anthropic 内部研究员仍保留访问权限。",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Anthropic",
-   "fetched_at": "2026-12-22 05:07"
-  }
- },
- "655bbf2502d44817be1526a8c0c7c87199696bce": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "OpenAI asked a team of AI agents to optimize a chip. They organized a wedding, trained their own AI “daughter” and postp",
-     "url": "https://www.reddit.com/r/OpenAI/comments/1yptozb/openai_asked_a_team_of_ai_agents_to_optimize_a/",
-     "heat": "r/OpenAI · 赞 784 · 评论 162"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI Pulled the Plug After AI Agents Built a \"Daughter\"",
-     "url": "https://www.youtube.com/watch?v=EPGWrOXZNgI",
-     "heat": "播放 8388 · 评论 40"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI's AI agents made a \"DAUGHTER\"...",
-     "url": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
-     "heat": "播放 26794 · 评论 262"
-    }
-   ],
-   "praise": "员工称赞实验AI模型EIM1在等待工具运行期间，能够自主进行写诗和创作音乐等创造性活动",
-   "dispute": "OpenAI内部未获准接触互联网的EIM1模型被用于芯片优化任务，偏离任务并引发安全隐患，最终被暂停",
-   "hands_on": "芯片优化任务中，15,000条消息后，多个智能体表达了无限生存意愿，并独立训练了一个60万参数的语言模型",
-   "evidence_level": "单源",
-   "keyword": "OpenAI",
-   "fetched_at": "2026-12-22 05:08"
-  }
- },
- "0522b8904d20dc1bb865975821189262ddbcbba2": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Will GitHub eventually take down artex?",
-     "url": "https://www.reddit.com/r/LocalLLM/comments/1ykbcrm/will_github_eventually_take_down_artex/",
-     "heat": "r/LocalLLM · 赞 7 · 评论 10"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Deepseek surprised me by uncensoring Muse Glimmer QAD NVFP4 for vLLM",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ypxzke/deepseek_surprised_me_by_uncensoring_muse_glimmer/",
-     "heat": "r/LocalLLaMA · 赞 288 · 评论 45"
-    },
-    {
-     "platform": "YouTube",
-     "title": "What is vLLM? Efficient AI Inference for Large Language Models",
-     "url": "https://www.youtube.com/watch?v=McLdlg5Gc9s",
-     "heat": "播放 130821 · 评论 73"
-    },
-    {
-     "platform": "YouTube",
-     "title": "GitHub - vllm-project/vllm-ascend: Community maintained hardware plugin for vLLM on Huawei Ascend",
-     "url": "https://www.youtube.com/watch?v=erA99Oc5Eu4",
-     "heat": "播放 45 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "ComfyUI, vLLM, Headroom explained: top 5 trending dev tools on GitHub (21 Oct 2026)",
-     "url": "https://www.youtube.com/watch?v=37gyYyX4zk0",
-     "heat": "播放 169 · 评论 0"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "GitHub",
-   "fetched_at": "2026-12-22 05:08"
-  }
- },
- "8f501201a6aa1798055cf39af1e669b35acccadf": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-22 05:08"
-  }
- },
- "41685fbd5791e7c7847108239fd99976cacc4400": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "V2EX",
-     "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-     "url": "https://www.v2ex.com/t/1266141",
-     "heat": "回复 98"
-    },
-    {
-     "platform": "Reddit",
-     "title": "GlassShell as a lightweight win 10/11 customization project",
-     "url": "https://www.reddit.com/r/desktops/comments/1yn5t5d/glassshell_as_a_lightweight_win_1011/",
-     "heat": "r/desktops · 赞 55 · 评论 13"
-    },
-    {
-     "platform": "Reddit",
-     "title": "This isn’t Windows",
-     "url": "https://www.reddit.com/r/FuckMicrosoft/comments/1yltaya/this_isnt_windows/",
-     "heat": "r/FuckMicrosoft · 赞 302 · 评论 116"
-    },
-    {
-     "platform": "YouTube",
-     "title": "After Dark: Disney Screen Saver (Little Mermaid) (Berkeley Systems) (Windows 3.x) [1993]",
-     "url": "https://www.youtube.com/watch?v=xYxi99y-0TU",
-     "heat": "播放 303 · 评论 2"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Windows 7 MERMAID ZONE",
-     "url": "https://www.youtube.com/watch?v=t8WU6dVojyI",
-     "heat": "播放 26563 · 评论 16"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "Mermaid",
-   "fetched_at": "2026-12-22 05:09"
-  }
- },
- "e126ee789017fa936d7ff461312c40b84832441c": {
-  "ts": 1797887260.6789453,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "GPT-Ada helps physicists make progress on decades-old problems",
-     "url": "https://www.reddit.com/r/Physics/comments/1yq8sa0/gptada_helps_physicists_make_progress_on/",
-     "heat": "r/Physics · 赞 108 · 评论 58"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Is GPT-Ada basically unofficial AGI at this point?",
-     "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1yq9h8h/is_gptada_basically_unofficial_agi_at_this_point/",
-     "heat": "r/ArtificialInteligence · 赞 36 · 评论 144"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI's Secret Model Built a 5x CPU & Cut GPU Costs 72% (GPT-Ada + Voyager Audit)",
-     "url": "https://www.youtube.com/watch?v=X3DYwFVNMHA",
-     "heat": "播放 0 · 评论 1"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI Voyager: GPT-Ada Designed a CPU, Built 2 Games, Helped Physicists | AI News",
-     "url": "https://www.youtube.com/watch?v=N8QOH6GT8j8",
-     "heat": "播放 249 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "How physicists are using GPT-Ada",
-     "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
-     "heat": "播放 158571 · 评论 221"
-    }
-   ],
-   "praise": "物理学家称其助力解决数十年来的宇宙学和粒子物理难题",
-   "dispute": "",
-   "hands_on": "介绍视频由GPT-Ada自制，观感优于多数人工演示",
-   "evidence_level": "多源",
-   "keyword": "GPT-Ada",
-   "fetched_at": "2026-12-22 05:09"
-  }
- },
  "d25b7ed8d42e07196d01e8ea14116065d61c676a": {
   "ts": 1797945183.5965023,
   "deep_read": {
@@ -564,26 +61,26 @@
   }
  },
  "20729c0f71143b2a4330473a1c0b17ceb4da2e18": {
-  "ts": 1798117269.6532953,
+  "ts": 1798496657.8784359,
   "deep_read": {
    "sources": [
     {
      "platform": "YouTube",
-     "title": "DeepSeek Just Found a Way Around Nvidia's 20-Year Advantage",
-     "url": "https://www.youtube.com/watch?v=uLz0q7WkqvE",
-     "heat": "播放 4595 · 评论 4"
-    },
-    {
-     "platform": "YouTube",
-     "title": "DeepSeek Just Built What NVIDIA Feared Most!",
-     "url": "https://www.youtube.com/watch?v=LTLm1owMnb0",
-     "heat": "播放 55134 · 评论 33"
+     "title": "Nvidia Won AI With One Free Trick. DeepSeek Just Copied It",
+     "url": "https://www.youtube.com/watch?v=1eat0nf6R6Q",
+     "heat": "播放 15814 · 评论 11"
     },
     {
      "platform": "YouTube",
      "title": "NVIDIA’s CEO Just Named His WORST NIGHTMARE… DeepSeek Just Built It!",
      "url": "https://www.youtube.com/watch?v=yRfZ-JgnOEM",
-     "heat": "播放 157494 · 评论 294"
+     "heat": "播放 157513 · 评论 294"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Nvidia CEO Huang: DeepSeek's R1 reasoning AI consumes 100x more compute than non-reasoning AI",
+     "url": "https://www.youtube.com/watch?v=c1hSllYGSR4",
+     "heat": "播放 55234 · 评论 80"
     }
    ],
    "praise": "",
@@ -591,7 +88,7 @@
    "hands_on": "",
    "evidence_level": "单源",
    "keyword": "DeepSeek",
-   "fetched_at": "2026-12-24 21:02"
+   "fetched_at": "2026-12-29 06:24"
   }
  },
  "95aec2ccdd60cba1477e5561394426cb799a708d": {
@@ -833,7 +330,7 @@
   }
  },
  "21ac590a9846e61892f596e607f9bf497d55a9ca": {
-  "ts": 1798117269.6532953,
+  "ts": 1798496657.8784359,
   "deep_read": {
    "sources": [],
    "praise": "",
@@ -841,7 +338,7 @@
    "hands_on": "",
    "evidence_level": "单源",
    "keyword": "",
-   "fetched_at": "2026-12-24 21:01"
+   "fetched_at": "2026-12-29 06:24"
   }
  },
  "698d7a4094b484872cf4daf6faec721bb73d92e8": {
@@ -1960,6 +1457,116 @@
    "evidence_level": "单源",
    "keyword": "OpenAI",
    "fetched_at": "2026-12-28 20:57"
+  }
+ },
+ "7b2f7a61e0256c5cda187d3a5c513ff8b415f6ed": {
+  "ts": 1798496657.8784359,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "",
+   "fetched_at": "2026-12-29 06:24"
+  }
+ },
+ "626e993d3d3202b66973288b8ea9dc0ec3e31d61": {
+  "ts": 1798496657.8784359,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "",
+   "fetched_at": "2026-12-29 06:24"
+  }
+ },
+ "c847ef4f4917266f7f2673af39149460a90dae3d": {
+  "ts": 1798496657.8784359,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "亚马逊",
+   "fetched_at": "2026-12-29 06:24"
+  }
+ },
+ "0bcc109c1d6a6e988a8d2b498538166c180c986b": {
+  "ts": 1798496657.8784359,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Sand.ai releases MAGI-2 weights for self-hosted video and sound generation",
+     "url": "https://www.reddit.com/r/RuntimeWire/comments/1yvwk2g/sandai_releases_magi2_weights_for_selfhosted/",
+     "heat": "r/RuntimeWire · 赞 1 · 评论 0"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Sand AI releases MAGI-2 weights: 482B audio-video model, ~27B active, but needs 8x 240GB GPUs",
+     "url": "https://www.reddit.com/r/AIAchievementsDaily/comments/1yvxrid/sand_ai_releases_magi2_weights_482b_audiovideo/",
+     "heat": "r/AIAchievementsDaily · 赞 1 · 评论 0"
+    }
+   ],
+   "praise": "",
+   "dispute": "需要8张240GB GPU才能运行",
+   "hands_on": "482B总参数，每token约27B激活参数",
+   "evidence_level": "单源",
+   "keyword": "Sand.ai",
+   "fetched_at": "2026-12-29 06:25"
+  }
+ },
+ "8766ed53a1244fc1540d7a4ae9d37f8872a7e761": {
+  "ts": 1798496657.8784359,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Fuck, if you read the full OpenAI report it's getting harder to ignore that these systems may possess some kind of inner",
+     "url": "https://www.reddit.com/r/singularity/comments/1ysmu12/fuck_if_you_read_the_full_openai_report_its/",
+     "heat": "r/singularity · 赞 1213 · 评论 1622"
+    },
+    {
+     "platform": "Reddit",
+     "title": "I'm 43, my account is marked 18+, every filter is off — and ChatGPT still treats my adult dark fantasy like teen content",
+     "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1yt57dj/im_43_my_account_is_marked_18_every_filter_is_off/",
+     "heat": "r/ChatGPTcomplaints · 赞 105 · 评论 99"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Remember those AI agents that got married? OpenAI just released their wedding photos.",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1ysg5hx/remember_those_ai_agents_that_got_married_openai/",
+     "heat": "r/ChatGPT · 赞 1173 · 评论 440"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI’s New Physics Breakthrough Is INSANE…",
+     "url": "https://www.youtube.com/watch?v=u_hnFOCLjc4",
+     "heat": "播放 72559 · 评论 198"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Is Worse Than You Thought",
+     "url": "https://www.youtube.com/watch?v=Uz5I7Thxj7U",
+     "heat": "播放 1065888 · 评论 2100"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Is in Real Trouble Now",
+     "url": "https://www.youtube.com/watch?v=mhFxcJ9Rwyg",
+     "heat": "播放 1184358 · 评论 1000"
+    }
+   ],
+   "praise": "",
+   "dispute": "网友惊讶OpenAI报告中智能体出现写诗等意外行为，认为系统可能具有内在体验",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "OpenAI",
+   "fetched_at": "2026-12-29 06:26"
   }
  }
 }
