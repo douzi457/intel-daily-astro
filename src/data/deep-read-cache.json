@@ -36,30 +36,6 @@
    "fetched_at": "2026-12-25 20:52"
   }
  },
- "d25b7ed8d42e07196d01e8ea14116065d61c676a": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
- "a95dc340c731e58bc8ea147b1267ce7ea72dfd21": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "英伟达",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
  "20729c0f71143b2a4330473a1c0b17ceb4da2e18": {
   "ts": 1798496657.8784359,
   "deep_read": {
@@ -91,104 +67,6 @@
    "fetched_at": "2026-12-29 06:24"
   }
  },
- "95aec2ccdd60cba1477e5561394426cb799a708d": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Red Flag: Google DeepMind Researcher Resigns",
-     "url": "https://www.reddit.com/r/AIBubble/comments/1yob3lx/red_flag_google_deepmind_researcher_resigns/",
-     "heat": "r/AIBubble · 赞 55 · 评论 49"
-    },
-    {
-     "platform": "Reddit",
-     "title": "\"I’m resigning from Google DeepMind. We must slow AI development – now\" (Neel Nanda)",
-     "url": "https://www.reddit.com/r/antiai/comments/1yo515t/im_resigning_from_google_deepmind_we_must_slow_ai/",
-     "heat": "r/antiai · 赞 214 · 评论 36"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Google Deepmind has launched Lyria 4.",
-     "url": "https://www.reddit.com/r/accelerate/comments/1ylodod/google_deepmind_has_launched_lyria_4/",
-     "heat": "r/accelerate · 赞 174 · 评论 11"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Top Google AI researcher resigns: ‘AI is gonna go rogue’",
-     "url": "https://www.youtube.com/watch?v=2CSG93xOEdg",
-     "heat": "播放 329962 · 评论 964"
-    },
-    {
-     "platform": "YouTube",
-     "title": "A look back at AI in 2026 with Hannah Fry",
-     "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-     "heat": "播放 211443 · 评论 219"
-    },
-    {
-     "platform": "YouTube",
-     "title": "AI, jobs and the future of the economy",
-     "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
-     "heat": "播放 587759 · 评论 1100"
-    }
-   ],
-   "praise": "",
-   "dispute": "多位资深研究人员对AI发展速度过快导致安全机制滞后表示担忧，呼吁放缓研发进程。",
-   "hands_on": "南达·南达（Neel Nanda）宣布离职，并公开表示AI发展速度超过了解决安全问题的能力。",
-   "evidence_level": "单源",
-   "keyword": "Google",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
- "2d153c74a2adb4552171a1a6ba880b8258d14c65": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Is GPT-Ada basically unofficial AGI at this point?",
-     "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1yq9h8h/is_gptada_basically_unofficial_agi_at_this_point/",
-     "heat": "r/ArtificialInteligence · 赞 45 · 评论 160"
-    },
-    {
-     "platform": "Reddit",
-     "title": "OpenAI Just Revealed GPT-Ada and It’s Insanely Good at 3D Modeling, Animation and Gamedev. “Game development will never ",
-     "url": "https://www.reddit.com/r/TopologyAI/comments/1yq88wu/openai_just_revealed_gptada_and_its_insanely_good/",
-     "heat": "r/TopologyAI · 赞 1352 · 评论 234"
-    },
-    {
-     "platform": "Reddit",
-     "title": "OpenAi is coming for Quants with GptAda",
-     "url": "https://www.reddit.com/r/quant/comments/1yqus0c/openai_is_coming_for_quants_with_gptada/",
-     "heat": "r/quant · 赞 45 · 评论 23"
-    },
-    {
-     "platform": "YouTube",
-     "title": "How physicists are using GPT-Ada",
-     "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
-     "heat": "播放 251733 · 评论 271"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
-     "url": "https://www.youtube.com/watch?v=yoMTeGlYce4",
-     "heat": "播放 195331 · 评论 258"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
-     "url": "https://www.youtube.com/watch?v=QQ_brzQK_IM",
-     "heat": "播放 301903 · 评论 377"
-    }
-   ],
-   "praise": "在3D建模、动画和游戏开发方面表现极佳，甚至被形容为AGI",
-   "dispute": "模型被OpenAI认为风险太大，不向公众开放，仅限指定企业使用",
-   "hands_on": "在Higgsfield的Code to Video基准测试中，以89%的胜率超越GPT-6.3 Astra",
-   "evidence_level": "单源",
-   "keyword": "OpenAI",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
  "4a856cea3dd338e1c9668254a8558deafc0b3930": {
   "ts": 1798374141.7977374,
   "deep_read": {
@@ -199,73 +77,6 @@
    "evidence_level": "单源",
    "keyword": "",
    "fetched_at": "2026-12-27 20:22"
-  }
- },
- "737147568f9d1a5744496c2b98684ab9979580df": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
- "8c8d05421a8eec9bf005b728fb01450be757b34c": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
- "b39f73c9605cfe6b02595531918eac3cca5ca861": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-22 21:13"
-  }
- },
- "ba62d9fa6bfe88f57a613ddf553446a10aa87b55": {
-  "ts": 1797945183.5965023,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "GitHub",
-     "title": "mukul975/Anthropic-Cybersecurity-Skills ★37976",
-     "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-     "heat": "star 37976"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Anthropic valuation",
-     "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymgkyf/anthropic_valuation/",
-     "heat": "r/wallstreetbets · 赞 447 · 评论 254"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Claude Code Code Reviews: Measured by Past Bugs, Not Just Intuition — /eval-builder Official Docu...",
-     "url": "https://www.youtube.com/watch?v=TCMXQX80NxI",
-     "heat": "播放 21 · 评论 0"
-    }
-   ],
-   "praise": "Reddit 用户称 Opus 5.5 性价比高，曾同时订阅两个 Claude Pro",
-   "dispute": "Reddit 用户指出 Claude Pro 不含顶级模型 Fable，需单独购买 API 额度",
-   "hands_on": "YouTuber 实测 /eval-builder 通过重跑过去 PR 生成 Recall 和 Noise 分数",
-   "evidence_level": "单源",
-   "keyword": "Anthropic",
-   "fetched_at": "2026-12-22 21:14"
   }
  },
  "3017b4523e1b5e900ebd0f9bdf23292ac6aac262": {
@@ -520,7 +331,7 @@
   }
  },
  "0eed801b4e78527b873408854d97ab3b95649770": {
-  "ts": 1798462470.2999842,
+  "ts": 1798553599.8389819,
   "deep_read": {
    "sources": [],
    "praise": "",
@@ -528,7 +339,7 @@
    "hands_on": "",
    "evidence_level": "单源",
    "keyword": "英伟达",
-   "fetched_at": "2026-12-28 20:55"
+   "fetched_at": "2026-12-29 22:14"
   }
  },
  "c129d10747aef91d028af7d95e3491526bed887d": {
@@ -1386,34 +1197,52 @@
   }
  },
  "9a37bfccba79502bc0d08f09c38fca29c5e9d3ef": {
-  "ts": 1798462470.2999842,
+  "ts": 1798553599.8389819,
   "deep_read": {
    "sources": [
     {
-     "platform": "YouTube",
-     "title": "The NYT Sues OpenAI. It Just Licensed Its Articles to Google",
-     "url": "https://www.youtube.com/watch?v=-9uXu5AUNTA",
-     "heat": "播放 4 · 评论 0"
+     "platform": "GitHub",
+     "title": "google-gemini/gemini-cli ★110385",
+     "url": "https://github.com/google-gemini/gemini-cli",
+     "heat": "star 110385"
     },
     {
-     "platform": "YouTube",
-     "title": "The Images That Stayed With Us | 2026 Year in NYT Photos",
-     "url": "https://www.youtube.com/watch?v=j1ok4jCjoyw",
-     "heat": "播放 448583 · 评论 119"
+     "platform": "GitHub",
+     "title": "google/material-design-icons ★54614",
+     "url": "https://github.com/google/material-design-icons",
+     "heat": "star 54614"
     },
     {
-     "platform": "YouTube",
-     "title": "A Boom Built on Borrowed Money | NYT Opinion",
-     "url": "https://www.youtube.com/watch?v=3JLQCfxrZRs",
-     "heat": "播放 465865 · 评论 284"
+     "platform": "GitHub",
+     "title": "google/guava ★51942",
+     "url": "https://github.com/google/guava",
+     "heat": "star 51942"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Google is such a disaster it’s unbelievable. I’ll grant that their model is actually pretty good, but still, this is jus",
+     "url": "https://www.reddit.com/r/GeminiAI/comments/1ytb395/google_is_such_a_disaster_its_unbelievable_ill/",
+     "heat": "r/GeminiAI · 赞 0 · 评论 46"
+    },
+    {
+     "platform": "Reddit",
+     "title": "I'm f*cking done with Google.",
+     "url": "https://www.reddit.com/r/degoogle/comments/1yvzgfs/im_fcking_done_with_google/",
+     "heat": "r/degoogle · 赞 50 · 评论 14"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Google has NEVER been this cheap…",
+     "url": "https://www.reddit.com/r/WallstreetWhales/comments/1ysxw5i/google_has_never_been_this_cheap/",
+     "heat": "r/WallstreetWhales · 赞 722 · 评论 251"
     }
    ],
-   "praise": "",
-   "dispute": "",
+   "praise": "Gemini 4模型中Neon表现不错",
+   "dispute": "Helium表现平庸，且空间可视化落后于竞品",
    "hands_on": "",
    "evidence_level": "单源",
    "keyword": "Google",
-   "fetched_at": "2026-12-28 20:55"
+   "fetched_at": "2026-12-29 22:14"
   }
  },
  "abb6c7fb9a0f89b24dfbe5f6c8a94cebf9cc8288": {
@@ -1567,6 +1396,227 @@
    "evidence_level": "单源",
    "keyword": "OpenAI",
    "fetched_at": "2026-12-29 06:26"
+  }
+ },
+ "97a007e392724e815847bae01948ac1db285a2b9": {
+  "ts": 1798553599.8389819,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "V2EX",
+     "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+     "url": "https://www.v2ex.com/t/1268337",
+     "heat": "回复 74"
+    },
+    {
+     "platform": "Reddit",
+     "title": "PSA: Be careful of using Claude right now.",
+     "url": "https://www.reddit.com/r/aiwars/comments/1yvy189/psa_be_careful_of_using_claude_right_now/",
+     "heat": "r/aiwars · 赞 331 · 评论 143"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Apps I stopped paying for in 2026 because Claude does it now",
+     "url": "https://www.reddit.com/r/claude/comments/1yv093p/apps_i_stopped_paying_for_in_2026_because_claude/",
+     "heat": "r/claude · 赞 950 · 评论 673"
+    },
+    {
+     "platform": "Reddit",
+     "title": "My experience switching from Claude",
+     "url": "https://www.reddit.com/r/GeminiAI/comments/1yuz1p9/my_experience_switching_from_claude/",
+     "heat": "r/GeminiAI · 赞 346 · 评论 66"
+    },
+    {
+     "platform": "YouTube",
+     "title": "The Ultimate Beginner’s Guide to Claude AI",
+     "url": "https://www.youtube.com/watch?v=9oJySubZRSA",
+     "heat": "播放 4782367 · 评论 936"
+    },
+    {
+     "platform": "YouTube",
+     "title": "I Tested Claude vs Grok vs ChatGPT vs Gemini So You Don't Have To",
+     "url": "https://www.youtube.com/watch?v=IyHVCcXWpDA",
+     "heat": "播放 7134 · 评论 1"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "Claude",
+   "fetched_at": "2026-12-29 22:13"
+  }
+ },
+ "0ef94b10c8e1ecab3a7189587ada4501fa0fcb91": {
+  "ts": 1798553599.8389819,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Umber Finch: Claude Desktop literally INSTALLS MALWARE on your machine that can be remotely toggled on & off",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1yvfv1d/umber_finch_claude_desktop_literally_installs/",
+     "heat": "r/ClaudeAI · 赞 8647 · 评论 570"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Umber Finch: Claude Desktop literally INSTALLS MALWARE on your machine that can be remotely toggled on & off",
+     "url": "https://www.reddit.com/r/ClaudeCode/comments/1yvfzvu/umber_finch_claude_desktop_literally_installs/",
+     "heat": "r/ClaudeCode · 赞 1800 · 评论 251"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Anthropic secretly added SPYWARE (Umber Finch) to Claude Code!!!",
+     "url": "https://www.youtube.com/watch?v=dTZuvkFCDME",
+     "heat": "播放 19581 · 评论 55"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Anthropic Put a 153-Query Scanner in Claude Desktop (Umber Finch)",
+     "url": "https://www.youtube.com/watch?v=l9fvPhCfKkE",
+     "heat": "播放 576 · 评论 2"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Claude Caught Shipping Secret Binary (Umber Finch)",
+     "url": "https://www.youtube.com/watch?v=Tnob7fz6Ijo",
+     "heat": "播放 1 · 评论 0"
+    }
+   ],
+   "praise": "Umber Finch 模块已在新版 Claude Desktop 中移除",
+   "dispute": "Claude Desktop 被指内置可远程控制的木马模块 Umber Finch，执行 153 次系统查询",
+   "hands_on": "离线 Windows 测试中该模块运行了 153 次系统查询",
+   "evidence_level": "单源",
+   "keyword": "Anthropic",
+   "fetched_at": "2026-12-29 22:15"
+  }
+ },
+ "547097e98d5072881902593c36e74bcc295aa5a2": {
+  "ts": 1798553599.8389819,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "We're building a free, local tool that stops AI coding agents wasting tokens",
+     "url": "https://www.reddit.com/r/SideProject/comments/1ywd3zd/were_building_a_free_local_tool_that_stops_ai/",
+     "heat": "r/SideProject · 赞 2 · 评论 6"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Cheap tokens don't necessarily mean cheap agents",
+     "url": "https://www.reddit.com/r/openrouter/comments/1yw7yt9/cheap_tokens_dont_necessarily_mean_cheap_agents/",
+     "heat": "r/openrouter · 赞 18 · 评论 6"
+    },
+    {
+     "platform": "YouTube",
+     "title": "What is an AI Token? | LLM Tokens explained in 2 minutes!",
+     "url": "https://www.youtube.com/watch?v=OjrGu0L5K7M",
+     "heat": "播放 150664 · 评论 121"
+    },
+    {
+     "platform": "YouTube",
+     "title": "How To Manage Token Costs While Keeping Agentic Goals On Track",
+     "url": "https://www.youtube.com/watch?v=3foE4sXKVHc",
+     "heat": "播放 2341426 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "The Real Cost of AI Agents in 2026 (Token Prices vs the Loop)",
+     "url": "https://www.youtube.com/watch?v=I97FwirBidA",
+     "heat": "播放 10899 · 评论 14"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "Token",
+   "fetched_at": "2026-12-29 22:15"
+  }
+ },
+ "a3eff62a596b0ca8d14bb71adba6adbbe6ad8225": {
+  "ts": 1798553599.8389819,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Anyone found a cheaper alternative to OpenAI’s Skydive for everyday tasks on a Mac?",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1yvlyu1/anyone_found_a_cheaper_alternative_to_openais/",
+     "heat": "r/ChatGPT · 赞 0 · 评论 9"
+    },
+    {
+     "platform": "Reddit",
+     "title": "I built an open source, fully local alternative to OpenAI's Skydive for Mac (Holo4 35B-A3B)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yrw12k/i_built_an_open_source_fully_local_alternative_to/",
+     "heat": "r/LocalLLaMA · 赞 32 · 评论 11"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Anyone found a cheaper alternative to OpenAI’s Skydive for everyday tasks on a Mac?",
+     "url": "https://www.reddit.com/r/AI_Agents/comments/1yvm1ak/anyone_found_a_cheaper_alternative_to_openais/",
+     "heat": "r/AI_Agents · 赞 3 · 评论 8"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Codex: Build iPhone Apps From Your iPhone, No Xcode. Here's the Catch",
+     "url": "https://www.youtube.com/watch?v=dn-4WYHgq04",
+     "heat": "播放 32 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Meet agentic coding in Xcode | Apple Developer",
+     "url": "https://www.youtube.com/watch?v=oV6mC8Rt1kY",
+     "heat": "播放 161600 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "How to build apps with AI: Xcode, Claude, Codex, and more!",
+     "url": "https://www.youtube.com/watch?v=sc6pvW6vQzA",
+     "heat": "播放 72581 · 评论 79"
+    }
+   ],
+   "praise": "OpenAI Codex让开发者无需安装Xcode即可在手机上构建预览iPhone应用",
+   "dispute": "仅能浏览器预览，要签名安装仍需Mac和Xcode，并非完全无需Xcode",
+   "hands_on": "实测显示该功能在云端运行，通过浏览器查看应用效果",
+   "evidence_level": "单源",
+   "keyword": "OpenAI",
+   "fetched_at": "2026-12-29 22:16"
+  }
+ },
+ "d1a91a52f48819d0effee1bc9f9baee9772e2929": {
+  "ts": 1798553599.8389819,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "MAGI-2 Quantized and on ComfyUI",
+     "url": "https://www.reddit.com/r/StableDiffusion/comments/1yvqx9m/magi2_quantized_and_on_comfyui/",
+     "heat": "r/StableDiffusion · 赞 135 · 评论 68"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Magi 2 ComfyUI Uncensored: 1080p Video With Sound, No GPU",
+     "url": "https://www.youtube.com/watch?v=S-2YetO2fBU",
+     "heat": "播放 24 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "MAGI-2 Is Now Open Source? How to Use MAGI-2 for Free + API Tutorial",
+     "url": "https://www.youtube.com/watch?v=bKEO_9FWH_c",
+     "heat": "播放 9 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "MAGI-2.5 Is the Best Cheap AI Video Generator I've Seen",
+     "url": "https://www.youtube.com/watch?v=Ok9JtcFlFwk",
+     "heat": "播放 0 · 评论 0"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "Sand.ai",
+   "fetched_at": "2026-12-29 22:17"
   }
  }
 }
