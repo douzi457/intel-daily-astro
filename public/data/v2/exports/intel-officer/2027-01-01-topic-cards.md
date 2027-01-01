@@ -1,27 +1,27 @@
-## 选题1：Meta has been selling a sunny story abou
-- 角度：Meta作为AI开源阵营旗手，其内部情绪与公开叙事脱节，正在动摇开发者与资本市场对其技术诚意的信心。
+## 选题1：[AINews] #DeClaude - Developer sentiment
+- 角度：AI编程工具是Agent落地的第一战场。Claude Code的口碑反转不仅影响Anthropic的
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，5家媒体
-- 验证：查阅原文[Meta has been selling a sunny ...]
+- 证据：核心信号第1条，3家媒体
+- 验证：查阅原文[[AINews] #DeClaude - Developer...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题2：Google's Gemini AI code breach is being 
-- 角度：FBI介入单一AI产品代码泄露，将AI知识产权保护从企业法务层面推升至国家安全执法层面，标志着大模型
+## 选题2：尽管隐私选择退出，OpenAI 的桌面应用程序仍不断向其服务器发送本地代码
+- 角度：在AI Agent深入本地开发环境（IDE/桌面）的趋势下，数据隐私是底线。OpenAI的“翻车”暴
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，4家媒体
-- 验证：查阅原文[Google's Gemini AI code breach...]
+- 证据：核心信号第2条，1家媒体
+- 验证：查阅原文[尽管隐私选择退出，OpenAI 的桌面应用程序仍不断向其服务...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
 
 ---
 
-## 选题3：Ask HN: Good Alternatives to Claude?
-- 角度：HN高热度讨论实质是开发者社区对AI模型定价与精度trade-off的集体校准。当Claude维持高
+## 选题3：新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能
+- 角度：金融是AI Agent最先实现高付费意愿的垂直赛道。OpenAI的针对性优化表明，通用AI正在向“行
 - 适合谁：AI开发者、技术决策者
 - 证据：核心信号第3条，1家媒体
-- 验证：查阅原文[Ask HN: Good Alternatives to C...]
+- 验证：查阅原文[新的金融服务 ChatGPT 通过 GPT-6.3 Astr...]
 - 风险：发布时间未知，需核实
 - 形式：实测教程
