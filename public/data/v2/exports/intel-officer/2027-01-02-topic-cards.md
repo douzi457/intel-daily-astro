@@ -1,27 +1,27 @@
-## 选题1：Meta has been selling a sunny story abou
-- 角度：内部负责人私下质疑公开叙事，揭示Meta在AI战略透明度上的裂痕，可能影响投资者信心与技术路线的信任
+## 选题1：如何让 Google 文档中的 AI 弹出窗口消失
+- 角度：这是AI产品“强推”策略引发的典型反弹案例。对于关注工具效率的创作者，这是一个极具共鸣的“去AI化”
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第1条，5家媒体
-- 验证：查阅原文[Meta has been selling a sunny ...]
+- 证据：核心信号第1条，1家媒体
+- 验证：查阅原文[如何让 Google 文档中的 AI 弹出窗口消失...]
 - 风险：发布时间未知，需核实
-- 形式：观点评论
+- 形式：实测教程
 
 ---
 
-## 选题2：2026 in LLMs: The year of tools in a loo
-- 角度：预测LLM将从单纯对话转向闭环工具调用，意味着Agent基础设施和API生态将成为2026年模型竞争
+## 选题2：Introducing Amazon Bedrock Managed Agent
+- 角度：Agent开发基础设施正在标准化。AWS将OpenAI模型纳入托管服务，表明云巨头在争夺Agent运
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第2条，1家媒体
-- 验证：查阅原文[2026 in LLMs: The year of tool...]
+- 证据：核心信号第2条，5家媒体
+- 验证：查阅原文[Introducing Amazon Bedrock Man...]
 - 风险：发布时间未知，需核实
-- 形式：观点评论
+- 形式：实测教程
 
 ---
 
-## 选题3：Bela Lugosi's Dracula and Boris Karloff'
-- 角度：经典影视进入公有领域，为生成式AI提供了无需版权争议的训练素材，可能改变多模态模型的合规数据获取成本
+## 选题3：如何使用 evals 使 GitHub Copilot 更有效
+- 角度：AI代码助手的企业级落地痛点之一是“不可控性”。GitHub官方提供Evals方法，标志着AI编程助
 - 适合谁：AI开发者、技术决策者
-- 证据：核心信号第3条，4家媒体
-- 验证：查阅原文[Bela Lugosi's Dracula and Bori...]
+- 证据：核心信号第3条，2家媒体
+- 验证：查阅原文[如何使用 evals 使 GitHub Copilot 更有...]
 - 风险：发布时间未知，需核实
-- 形式：观点评论
+- 形式：实测教程
