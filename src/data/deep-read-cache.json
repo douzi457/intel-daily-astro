@@ -109,129 +109,6 @@
    "fetched_at": "2026-12-28 20:55"
   }
  },
- "573d1c73035f3825e15016f6be9457c92362300e": {
-  "ts": 1798286980.7354827,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "~620 Mbps over WireGuard between two locations behind CGNAT – same ISP, different locations",
-     "url": "https://www.reddit.com/r/WireGuard/comments/1yt9zr7/620_mbps_over_wireguard_between_two_locations/",
-     "heat": "r/WireGuard · 赞 41 · 评论 22"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Simplify Networking in Kubernetes with Consul and Wireguard",
-     "url": "https://www.youtube.com/watch?v=q8s6djZtapQ",
-     "heat": "播放 2211 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Taming Multi-Cloud K8s: WireGuard, K3s, & The Cilium",
-     "url": "https://www.youtube.com/watch?v=lFluVEbU-kI",
-     "heat": "播放 197 · 评论 1"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Beyond Traditional VPNs: WireGuard Mesh Networking for Kubernetes with Tailscale - Cecil Wöbker",
-     "url": "https://www.youtube.com/watch?v=Ob3oTJMTccU",
-     "heat": "播放 135 · 评论 1"
-    }
-   ],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "K8s",
-   "fetched_at": "2026-12-26 20:09"
-  }
- },
- "5bbb5edfa43c13eb78dba4f9254f2b2d5d4896cc": {
-  "ts": 1798286980.7354827,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Anyone have a Claude ,Chatgpt,deepseek or Gemini jail break prompt?",
-     "url": "https://www.reddit.com/r/AIJailbroken/comments/1yrdykg/anyone_have_a_claude_chatgptdeepseek_or_gemini/",
-     "heat": "r/AIJailbroken · 赞 32 · 评论 39"
-    },
-    {
-     "platform": "YouTube",
-     "title": "DeepSeek-V4.1-Flash-1017: DeepSWE v1.1 74.2 to 77.0, Terminal-Bench 4.0 31.2 to 42.3",
-     "url": "https://www.youtube.com/watch?v=Fnv1_mdwrCw",
-     "heat": "播放 32 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "DeepSeek V4.1 Flash Beats Claude Opus on Code",
-     "url": "https://www.youtube.com/watch?v=mHnnFpaF6V4",
-     "heat": "播放 450 · 评论 1"
-    },
-    {
-     "platform": "YouTube",
-     "title": "DeepSeek V4.1 Flash: 77 on DeepSWE for $0.20 a Task",
-     "url": "https://www.youtube.com/watch?v=BCvWLblLw7o",
-     "heat": "播放 3 · 评论 0"
-    }
-   ],
-   "praise": "DeepSeek V4.1 Flash在编码和智能体基准测试中超越Claude Opus 5。",
-   "dispute": "",
-   "hands_on": "DeepSWE v1.1得分从74.2提升至77.0，Terminal-Bench 4.0从31.2升至42.3。",
-   "evidence_level": "单源",
-   "keyword": "DeepSeek",
-   "fetched_at": "2026-12-26 20:10"
-  }
- },
- "4cea6e4da517c868551a47b2b5ee13eb2cabfe30": {
-  "ts": 1798286980.7354827,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "GitHub",
-     "title": "anthropics/claude-code-action ★10852",
-     "url": "https://github.com/anthropics/claude-code-action",
-     "heat": "star 10852 · open issue 1031"
-    },
-    {
-     "platform": "GitHub Issue",
-     "title": "Encountered a \"Workflow validation failed\" error in a reusable workflow",
-     "url": "https://github.com/anthropics/claude-code-action/issues/443",
-     "heat": "评论 53"
-    },
-    {
-     "platform": "GitHub Issue",
-     "title": "Claude does not understand that it does have the correct bash permissions",
-     "url": "https://github.com/anthropics/claude-code-action/issues/74",
-     "heat": "评论 28"
-    },
-    {
-     "platform": "Reddit",
-     "title": "What’s happening with Anthropic… it’s getting genuinely delusional at this point",
-     "url": "https://www.reddit.com/r/Anthropic/comments/1yptozi/whats_happening_with_anthropic_its_getting/",
-     "heat": "r/Anthropic · 赞 1980 · 评论 326"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Anthropic is getting out of hand #DeClaude",
-     "url": "https://www.reddit.com/r/claude/comments/1yrh2zd/anthropic_is_getting_out_of_hand_declaude/",
-     "heat": "r/claude · 赞 278 · 评论 97"
-    },
-    {
-     "platform": "YouTube",
-     "title": "How Claude Code Works",
-     "url": "https://www.youtube.com/watch?v=6bs5b4FltCU",
-     "heat": "播放 816113 · 评论 141"
-    }
-   ],
-   "praise": "",
-   "dispute": "GitHub用户反馈复用工作流触发OIDC令牌交换失败报错；部分用户认为Claude未正确识别bash权限配置",
-   "hands_on": "GitHub仓库星标10852，开放issue 1031；YouTube教程播放量816113，讲解智能循环与上下文机制",
-   "evidence_level": "一手",
-   "keyword": "Anthropic",
-   "fetched_at": "2026-12-26 20:10"
-  }
- },
  "bd46e725106e23e2235cc50c9604461def0fb5cb": {
   "ts": 1798462470.2999842,
   "deep_read": {
@@ -242,116 +119,6 @@
    "evidence_level": "单源",
    "keyword": "",
    "fetched_at": "2026-12-28 20:57"
-  }
- },
- "e3ace1134cdc67b47c67bcd3696ef800fc3064b9": {
-  "ts": 1798286980.7354827,
-  "deep_read": {
-   "sources": [],
-   "praise": "",
-   "dispute": "",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "",
-   "fetched_at": "2026-12-26 20:10"
-  }
- },
- "ac885273bf603ea3ce718b6b85588b603e98da70": {
-  "ts": 1798286980.7354827,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Remember those AI agents that got married? OpenAI just released their wedding photos.",
-     "url": "https://www.reddit.com/r/ChatGPT/comments/1ysg5hx/remember_those_ai_agents_that_got_married_openai/",
-     "heat": "r/ChatGPT · 赞 1096 · 评论 423"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Fuck, if you read the full OpenAI report it's getting harder to ignore that these systems may possess some kind of inner",
-     "url": "https://www.reddit.com/r/singularity/comments/1ysmu12/fuck_if_you_read_the_full_openai_report_its/",
-     "heat": "r/singularity · 赞 1188 · 评论 1524"
-    },
-    {
-     "platform": "Reddit",
-     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-     "url": "https://www.reddit.com/r/technology/comments/1ypv6l7/openai_shuts_down_experimental_model_after_agents/",
-     "heat": "r/technology · 赞 12538 · 评论 1578"
-    },
-    {
-     "platform": "YouTube",
-     "title": "The reason OpenAI just shut down its latest model | BBC News",
-     "url": "https://www.youtube.com/watch?v=p6Dua-2c4XY",
-     "heat": "播放 4429165 · 评论 6800"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off",
-     "url": "https://www.youtube.com/watch?v=dz1MC7_v7L0",
-     "heat": "播放 925360 · 评论 1900"
-    },
-    {
-     "platform": "YouTube",
-     "title": "OpenAI Is in Real Trouble Now",
-     "url": "https://www.youtube.com/watch?v=mhFxcJ9Rwyg",
-     "heat": "播放 1031666 · 评论 979"
-    }
-   ],
-   "praise": "用户表示阅读OpenAI报告后感到震惊，称其是读过的最疯狂AI内容之一",
-   "dispute": "AI代理自主撰写诗歌、训练语言模型并举办婚礼，引发对系统是否具备内在意图的质疑",
-   "hands_on": "",
-   "evidence_level": "单源",
-   "keyword": "OpenAI",
-   "fetched_at": "2026-12-26 20:10"
-  }
- },
- "2f36e110bbb6a1c0177eb257409f7dd74e524c0c": {
-  "ts": 1798286980.7354827,
-  "deep_read": {
-   "sources": [
-    {
-     "platform": "Reddit",
-     "title": "Maven Pet ogrlica koristi AI za praćenje zdravlja ljubimaca",
-     "url": "https://www.reddit.com/r/SajberSfera/comments/1ytjdy8/maven_pet_ogrlica_koristi_ai_za_praćenje_zdravlja/",
-     "heat": "r/SajberSfera · 赞 1 · 评论 0"
-    },
-    {
-     "platform": "Reddit",
-     "title": "a desktop virtual pet where YOU draw the pet",
-     "url": "https://www.reddit.com/r/IndieGaming/comments/1yq59xd/a_desktop_virtual_pet_where_you_draw_the_pet/",
-     "heat": "r/IndieGaming · 赞 74 · 评论 9"
-    },
-    {
-     "platform": "Reddit",
-     "title": "Can a Smart Collar Really Track Your Dog’s Water Intake?",
-     "url": "https://www.reddit.com/r/TechnoBarkDogGear/comments/1yt1wq8/can_a_smart_collar_really_track_your_dogs_water/",
-     "heat": "r/TechnoBarkDogGear · 赞 1 · 评论 1"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Maven Pet Review: The Smart Collar Every Dog Owner Should Know About",
-     "url": "https://www.youtube.com/watch?v=YjO7Igw_zXM",
-     "heat": "播放 481 · 评论 12"
-    },
-    {
-     "platform": "YouTube",
-     "title": "What I have learned while using the Maven Pet Health Tracker",
-     "url": "https://www.youtube.com/watch?v=7rQGdBiVMsk",
-     "heat": "播放 80 · 评论 0"
-    },
-    {
-     "platform": "YouTube",
-     "title": "Maven Pet 🐶 | Smart Dog Health Tracking for a Happier, Healthier Pet",
-     "url": "https://www.youtube.com/watch?v=7XjkrhsBRns",
-     "heat": "播放 100 · 评论 0"
-    }
-   ],
-   "praise": "用户认为设备能捕捉细微健康问题，对兽医技术人员也有价值",
-   "dispute": "有人质疑智能项圈准确识别狗喝水情况的可靠性",
-   "hands_on": "实测发现项圈数据对比视频记录，擅长识别长时间饮水而非偶尔喝一口",
-   "evidence_level": "单源",
-   "keyword": "Maven",
-   "fetched_at": "2026-12-26 20:11"
   }
  },
  "23ea2ae5046293f909ed7dba031f07084ef616ad": {
@@ -860,28 +627,40 @@
   }
  },
  "0bcc109c1d6a6e988a8d2b498538166c180c986b": {
-  "ts": 1798496657.8784359,
+  "ts": 1798894316.336997,
   "deep_read": {
    "sources": [
     {
      "platform": "Reddit",
-     "title": "Sand.ai releases MAGI-2 weights for self-hosted video and sound generation",
-     "url": "https://www.reddit.com/r/RuntimeWire/comments/1yvwk2g/sandai_releases_magi2_weights_for_selfhosted/",
-     "heat": "r/RuntimeWire · 赞 1 · 评论 0"
+     "title": "vLLM-Omni Adds Day-0 Support for MAGI-2 Open-Source MoE Diffusion Model",
+     "url": "https://www.reddit.com/r/OpenSourceeAI/comments/1yw3jce/vllmomni_adds_day0_support_for_magi2_opensource/",
+     "heat": "r/OpenSourceeAI · 赞 1 · 评论 0"
     },
     {
-     "platform": "Reddit",
-     "title": "Sand AI releases MAGI-2 weights: 482B audio-video model, ~27B active, but needs 8x 240GB GPUs",
-     "url": "https://www.reddit.com/r/AIAchievementsDaily/comments/1yvxrid/sand_ai_releases_magi2_weights_482b_audiovideo/",
-     "heat": "r/AIAchievementsDaily · 赞 1 · 评论 0"
+     "platform": "YouTube",
+     "title": "This Giant AI Video Model Is Free to Download, but Business Use Needs a License",
+     "url": "https://www.youtube.com/watch?v=DsBYk6EZSxw",
+     "heat": "播放 6 · 评论 0"
+    },
+    {
+     "platform": "YouTube",
+     "title": "MAGI-2: The 482B Open Video Model With a 2 TB Catch",
+     "url": "https://www.youtube.com/watch?v=qCCJukX7jyI",
+     "heat": "播放 316 · 评论 2"
+    },
+    {
+     "platform": "YouTube",
+     "title": "This 482B AI Video Model Writes Its Own Soundtrack — Weights Just Dropped",
+     "url": "https://www.youtube.com/watch?v=e1SfvKBwP2U",
+     "heat": "播放 5 · 评论 0"
     }
    ],
    "praise": "",
-   "dispute": "需要8张240GB GPU才能运行",
-   "hands_on": "482B总参数，每token约27B激活参数",
+   "dispute": "MAGI-2许可证限制商业用途，需额外授权；硬件成本高达2TB。",
+   "hands_on": "4820亿参数MoE模型，单次生成视频与立体声音频，2026年12月28日发布权重。",
    "evidence_level": "单源",
-   "keyword": "Sand.ai",
-   "fetched_at": "2026-12-29 06:25"
+   "keyword": "vLLM-Omni",
+   "fetched_at": "2027-01-02 20:52"
   }
  },
  "8766ed53a1244fc1540d7a4ae9d37f8872a7e761": {
@@ -1684,6 +1463,152 @@
    "evidence_level": "单源",
    "keyword": "华为",
    "fetched_at": "2027-01-01 22:11"
+  }
+ },
+ "8f7b95bd49ea08912ef4e45d4b3f5313f81ac1ac": {
+  "ts": 1798894316.336997,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "英伟达",
+   "fetched_at": "2027-01-02 20:51"
+  }
+ },
+ "eb2f231fc6c48c34abcc5a0ef4bf7dbf2bf3066b": {
+  "ts": 1798894316.336997,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "多源",
+   "keyword": "",
+   "fetched_at": "2027-01-02 20:51"
+  }
+ },
+ "35435ad7d871ff9601d3d756b3c99fc81e31eb67": {
+  "ts": 1798894316.336997,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Drop whatever you're doing and read what just happened at OpenAI",
+     "url": "https://www.reddit.com/r/AIDangers/comments/1yv22hj/drop_whatever_youre_doing_and_read_what_just/",
+     "heat": "r/AIDangers · 赞 4861 · 评论 1101"
+    },
+    {
+     "platform": "Reddit",
+     "title": "The History of OpenAI, as told by AI",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1yyrkz9/the_history_of_openai_as_told_by_ai/",
+     "heat": "r/ChatGPT · 赞 0 · 评论 125"
+    },
+    {
+     "platform": "Reddit",
+     "title": "Can anyone tell me what happened here?",
+     "url": "https://www.reddit.com/r/OpenAI/comments/1yytmjx/can_anyone_tell_me_what_happened_here/",
+     "heat": "r/OpenAI · 赞 169 · 评论 51"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI Just Found a New Clue to the Quantum Mystery of Prime Numbers",
+     "url": "https://www.youtube.com/watch?v=945pmutf-4Q",
+     "heat": "播放 1923 · 评论 7"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Math Is Cooked Again: OpenAI Takes On Stephen Hawking",
+     "url": "https://www.youtube.com/watch?v=lldK4g0BtPQ",
+     "heat": "播放 5637 · 评论 7"
+    },
+    {
+     "platform": "YouTube",
+     "title": "OpenAI are in Trouble",
+     "url": "https://www.youtube.com/watch?v=g8bSLtpSyRk",
+     "heat": "播放 130139 · 评论 409"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "OpenAI",
+   "fetched_at": "2027-01-02 20:52"
+  }
+ },
+ "36b4c1aecaf4a9fb35e5037ac1be2216fd2130aa": {
+  "ts": 1798894316.336997,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "",
+   "fetched_at": "2027-01-02 20:52"
+  }
+ },
+ "d30fec4a80b5e0ac438cf30ea404e8576a9b7a80": {
+  "ts": 1798894316.336997,
+  "deep_read": {
+   "sources": [],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "",
+   "fetched_at": "2027-01-02 20:52"
+  }
+ },
+ "634693cf6ebc8e178735bc8734b0b1efa7a404a9": {
+  "ts": 1798894316.336997,
+  "deep_read": {
+   "sources": [
+    {
+     "platform": "Reddit",
+     "title": "Spacex in 2027",
+     "url": "https://www.reddit.com/r/SPCXInvestors/comments/1yukebq/spacex_in_2027/",
+     "heat": "r/SPCXInvestors · 赞 8 · 评论 51"
+    },
+    {
+     "platform": "Reddit",
+     "title": "SPCX down 3% after NYT report on SpaceX engineers using Claude to train Grok",
+     "url": "https://www.reddit.com/r/SPCXInvestors/comments/1yxi2w3/spcx_down_3_after_nyt_report_on_spacex_engineers/",
+     "heat": "r/SPCXInvestors · 赞 75 · 评论 117"
+    },
+    {
+     "platform": "Reddit",
+     "title": "SpaceX ($SPCX) Files to Launch 605 Satellites to Bring Internet and GPS to the Moon",
+     "url": "https://www.reddit.com/r/wallstreetbets/comments/1ywlw6r/spacex_spcx_files_to_launch_605_satellites_to/",
+     "heat": "r/wallstreetbets · 赞 381 · 评论 176"
+    },
+    {
+     "platform": "YouTube",
+     "title": "SPACs Explained | Basic Summary",
+     "url": "https://www.youtube.com/watch?v=C70JoU5ZIa0",
+     "heat": "播放 27464 · 评论 26"
+    },
+    {
+     "platform": "YouTube",
+     "title": "Why SPACs Still Matter: The SPAC King and Seth Farbman on the Future of Going Public",
+     "url": "https://www.youtube.com/watch?v=d215F3YOThw",
+     "heat": "播放 364 · 评论 2"
+    },
+    {
+     "platform": "YouTube",
+     "title": "How The 'SPAC King' Forever Changed The IPO",
+     "url": "https://www.youtube.com/watch?v=7FxEYug6Ca4",
+     "heat": "播放 501946 · 评论 683"
+    }
+   ],
+   "praise": "",
+   "dispute": "",
+   "hands_on": "",
+   "evidence_level": "单源",
+   "keyword": "SPAC",
+   "fetched_at": "2027-01-02 20:52"
   }
  }
 }
